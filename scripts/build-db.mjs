@@ -106,11 +106,11 @@ CREATE TABLE stadiums (
   roof_type_id TEXT NOT NULL REFERENCES roof_types(id),
   surface_id TEXT NOT NULL REFERENCES surfaces(id),
   era_id TEXT NOT NULL REFERENCES eras(id),
-  capacity INTEGER NOT NULL CHECK (capacity >= 20000 AND capacity <= 200000),
-  record_attendance INTEGER NOT NULL CHECK (record_attendance >= capacity),
+  capacity INTEGER NOT NULL CHECK (capacity >= 10000 AND capacity <= 200000),
+  record_attendance INTEGER CHECK (record_attendance IS NULL OR record_attendance >= capacity),
   opened_year INTEGER NOT NULL CHECK (opened_year BETWEEN 1800 AND 2026),
   renovated_year INTEGER CHECK (renovated_year IS NULL OR renovated_year >= opened_year),
-  construction_cost_usd_m REAL NOT NULL CHECK (construction_cost_usd_m > 0),
+  construction_cost_usd_m REAL CHECK (construction_cost_usd_m IS NULL OR construction_cost_usd_m > 0),
   home_tenants TEXT NOT NULL,
   lat REAL NOT NULL CHECK (lat BETWEEN -90 AND 90),
   lon REAL NOT NULL CHECK (lon BETWEEN -180 AND 180),
@@ -180,13 +180,17 @@ for (const s of stadiumRows) {
 const byCapacity = [...stadiumRows].sort((a, b) => b.capacity - a.capacity || a.rank - b.rank);
 const capacityRank = new Map(byCapacity.map((s, i) => [s.id, i + 1]));
 
-const byRecord = [...stadiumRows].sort((a, b) => b.record_attendance - a.record_attendance || a.rank - b.rank);
+const byRecord = stadiumRows
+  .filter((s) => s.record_attendance !== null)
+  .sort((a, b) => b.record_attendance - a.record_attendance || a.rank - b.rank);
 const recordRank = new Map(byRecord.map((s, i) => [s.id, i + 1]));
 
 const byAge = [...stadiumRows].sort((a, b) => a.opened_year - b.opened_year || a.rank - b.rank);
 const ageRank = new Map(byAge.map((s, i) => [s.id, i + 1]));
 
-const byCost = [...stadiumRows].sort((a, b) => b.construction_cost_usd_m - a.construction_cost_usd_m || a.rank - b.rank);
+const byCost = stadiumRows
+  .filter((s) => s.construction_cost_usd_m !== null)
+  .sort((a, b) => b.construction_cost_usd_m - a.construction_cost_usd_m || a.rank - b.rank);
 const costRank = new Map(byCost.map((s, i) => [s.id, i + 1]));
 
 const stadiums = stadiumRows.map((s) => {
@@ -203,15 +207,17 @@ const stadiums = stadiumRows.map((s) => {
 
   return {
     ...s,
+    record_attendance: s.record_attendance === null ? null : Number(s.record_attendance),
     renovated_year: s.renovated_year === null ? null : Number(s.renovated_year),
+    construction_cost_usd_m: s.construction_cost_usd_m === null ? null : Number(s.construction_cost_usd_m),
     country_name: country?.name ?? s.country_id,
     country_iso2: country?.iso2 ?? s.country_id.toUpperCase(),
     region_name: region?.name ?? s.region_id,
     capacity_tier: getCapacityTier(s.capacity),
     capacity_rank: capacityRank.get(s.id),
-    record_rank: recordRank.get(s.id),
+    record_rank: recordRank.get(s.id) ?? null,
     age_rank: ageRank.get(s.id),
-    cost_rank: costRank.get(s.id),
+    cost_rank: costRank.get(s.id) ?? null,
     crosslinks,
   };
 });
@@ -232,8 +238,8 @@ checkUsed(surfaces, 'surface_id', 'surfaces');
 checkUsed(eras, 'era_id', 'eras');
 checkUsed(countries, 'country_id', 'countries');
 
-if (stadiums.length !== 100) {
-  throw new Error(`Expected exactly 100 stadiums, found ${stadiums.length}`);
+if (stadiums.length < 100) {
+  throw new Error(`Expected at least 100 stadiums, found ${stadiums.length}`);
 }
 
 const dataset = {

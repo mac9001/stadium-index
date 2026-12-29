@@ -9,6 +9,7 @@ import {
   formatCoords,
   formatCost,
   formatNumber,
+  formatOptionalNumber,
   formatYearSpan,
   getCapacityTierSlug,
   getCrosslinkSiteLabel,
@@ -130,7 +131,7 @@ export function StadiumDetailPage() {
             </div>
             <div>
               <dt>Record Attendance</dt>
-              <dd className="mono gold-text">{formatNumber(stadium.record_attendance)}</dd>
+              <dd className="mono gold-text">{formatOptionalNumber(stadium.record_attendance)}</dd>
             </div>
             <div>
               <dt>Opened / Renovated</dt>
@@ -153,7 +154,7 @@ export function StadiumDetailPage() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Wikipedia &nearr;
+                  Wikipedia &#8599;
                 </a>
               </dd>
             </div>
@@ -169,8 +170,10 @@ export function StadiumDetailPage() {
         </Link>
         <Link to="/lists/record-attendance/" className="standing-tile">
           <span>Record Crowd Rank</span>
-          <strong>#{standings.recordRank}</strong>
-          <small>{formatNumber(stadium.record_attendance)} peak</small>
+          <strong>{standings.recordRank !== null ? `#${standings.recordRank}` : '—'}</strong>
+          <small>
+            {stadium.record_attendance !== null ? `${formatNumber(stadium.record_attendance)} peak` : 'not published'}
+          </small>
         </Link>
         <Link to="/lists/oldest-historic/" className="standing-tile">
           <span>Heritage Rank</span>
@@ -179,8 +182,12 @@ export function StadiumDetailPage() {
         </Link>
         <Link to="/compare/" className="standing-tile">
           <span>Investment Rank</span>
-          <strong>#{standings.costRank}</strong>
-          <small>{formatCost(stadium.construction_cost_usd_m)} benchmark</small>
+          <strong>{standings.costRank !== null ? `#${standings.costRank}` : '—'}</strong>
+          <small>
+            {stadium.construction_cost_usd_m !== null
+              ? `${formatCost(stadium.construction_cost_usd_m)} benchmark`
+              : 'scope varies'}
+          </small>
         </Link>
         <Link to={`/regions/${stadium.region_id}/`} className="standing-tile">
           <span>Regional Rank</span>
@@ -251,7 +258,7 @@ export function StadiumDetailPage() {
               cells: [
                 <Link key="country" to={`/countries/${p.country_id}/`}>{p.country_name}</Link>,
                 <span key="cap" className="mono">{formatNumber(p.capacity)}</span>,
-                <span key="rec" className="mono">{formatNumber(p.record_attendance)}</span>,
+                <span key="rec" className="mono">{formatOptionalNumber(p.record_attendance)}</span>,
                 roofTypesMap.get(p.roof_type_id)?.name ?? p.roof_type_id,
                 surfacesMap.get(p.surface_id)?.name ?? p.surface_id,
                 <span key="yr" className="mono">{p.opened_year}</span>,
@@ -275,7 +282,7 @@ export function StadiumDetailPage() {
                 className="cross-card"
               >
                 <span className="pill-tag">{getCrosslinkSiteLabel(x.target_site)}</span>
-                <h3>{x.target_name} &nearr;</h3>
+                <h3>{x.target_name} &#8599;</h3>
                 <p className="muted">{x.relation_note}</p>
               </a>
             ))}

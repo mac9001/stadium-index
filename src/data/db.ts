@@ -81,15 +81,20 @@ export function formatNumber(n: number): string {
   return n.toLocaleString('en-US');
 }
 
+export function formatOptionalNumber(n: number | null): string {
+  return n === null ? '—' : n.toLocaleString('en-US');
+}
+
 export function formatCapacity(n: number): string {
   return `${n.toLocaleString('en-US')} seats`;
 }
 
-export function formatCost(millionsUsd: number): string {
+export function formatCost(millionsUsd: number | null): string {
+  if (millionsUsd === null) return '—';
   if (millionsUsd >= 1000) {
     return `$${(millionsUsd / 1000).toFixed(2)}B`;
   }
-  return `$${millionsUsd.toLocaleString('en-US', { maximumFractionDigits: 0 })}M`;
+  return `$${millionsUsd.toLocaleString('en-US', { maximumFractionDigits: 1 })}M`;
 }
 
 export function formatYearSpan(opened: number, renovated: number | null): string {
@@ -137,10 +142,16 @@ export function getStadiumStandings(stadium: Stadium) {
 
 export function getGlobalAverages() {
   const total = dataset.stadiums.length;
+  const withRecord = dataset.stadiums.filter((s) => s.record_attendance !== null);
+  const withCost = dataset.stadiums.filter((s) => s.construction_cost_usd_m !== null);
   return {
     capacity: Math.round(dataset.stadiums.reduce((acc, s) => acc + s.capacity, 0) / total),
-    recordAttendance: Math.round(dataset.stadiums.reduce((acc, s) => acc + s.record_attendance, 0) / total),
-    costUsdM: Math.round(dataset.stadiums.reduce((acc, s) => acc + s.construction_cost_usd_m, 0) / total),
+    recordAttendance: Math.round(
+      withRecord.reduce((acc, s) => acc + (s.record_attendance ?? 0), 0) / Math.max(1, withRecord.length)
+    ),
+    costUsdM: Math.round(
+      withCost.reduce((acc, s) => acc + (s.construction_cost_usd_m ?? 0), 0) / Math.max(1, withCost.length)
+    ),
     openedYear: Math.round(dataset.stadiums.reduce((acc, s) => acc + s.opened_year, 0) / total),
     colossusCount: dataset.stadiums.filter((s) => s.capacity >= 100000).length,
     enclosedCount: dataset.stadiums.filter(
@@ -278,9 +289,12 @@ export const LIST_DEFS: ListDef[] = [
     description:
       'Stadiums that staged the largest verified crowds in human sporting and event history—led by Maracanã’s 199,854 crowd in 1950 and Rungrado’s 190,000 gathering.',
     metricLabel: 'All-Time Record',
-    getMetric: (s) => formatNumber(s.record_attendance),
+    getMetric: (s) => formatOptionalNumber(s.record_attendance),
     filterSort: (stadiums) =>
-      [...stadiums].sort((a, b) => b.record_attendance - a.record_attendance || a.rank - b.rank).slice(0, 10),
+      stadiums
+        .filter((s) => s.record_attendance !== null)
+        .sort((a, b) => (b.record_attendance ?? 0) - (a.record_attendance ?? 0) || a.rank - b.rank)
+        .slice(0, 10),
   },
   {
     id: 'olympic-world-cup',

@@ -9,6 +9,7 @@ import {
   erasMap,
   formatCost,
   formatNumber,
+  formatOptionalNumber,
   regionsMap,
   roofTypesMap,
   sportsMap,
@@ -189,7 +190,7 @@ export function GroupPage({ kind }: { kind: GroupKind }) {
             roofTypesMap.get(s.roof_type_id)?.name ?? s.roof_type_id,
             surfacesMap.get(s.surface_id)?.name ?? s.surface_id,
             <span key="cap" className="mono">{formatNumber(s.capacity)}</span>,
-            <span key="rec" className="mono">{formatNumber(s.record_attendance)}</span>,
+            <span key="rec" className="mono">{formatOptionalNumber(s.record_attendance)}</span>,
             <span key="yr" className="mono">{s.opened_year}</span>,
           ],
         }))}

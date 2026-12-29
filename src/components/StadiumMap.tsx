@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { feature, mesh } from 'topojson-client';
 import type { GeometryCollection, Topology } from 'topojson-specification';
 import countriesTopo from 'world-atlas/countries-110m.json';
-import { formatCoords, formatNumber } from '../data/db';
+import { dataset, formatCoords, formatNumber } from '../data/db';
 import type { Stadium } from '../types';
 
 const W = 880;
@@ -34,7 +34,7 @@ export function StadiumMap({
   showLocalityStrip = false,
 }: Props) {
   const canZoomFocus = Boolean(focusStadium);
-  const canZoomCollection = !focusStadium && stadiums.length > 0 && stadiums.length < 100;
+  const canZoomCollection = !focusStadium && stadiums.length > 0 && stadiums.length < dataset.stadiums.length;
   const canZoom = canZoomFocus || canZoomCollection;
 
   const [zoom, setZoom] = useState(defaultZoom && canZoom);
@@ -232,7 +232,7 @@ export function StadiumMap({
               <span> &middot; {formatNumber(focusStadium.capacity)} seats</span>
               <span> &middot; </span>
               <a href={osmUrl} target="_blank" rel="noreferrer">
-                OpenStreetMap &nearr;
+                OpenStreetMap &#8599;
               </a>
             </p>
           </li>

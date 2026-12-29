@@ -66,10 +66,10 @@ export interface Stadium {
   surface_id: string;
   era_id: string;
   capacity: number;
-  record_attendance: number;
+  record_attendance: number | null;
   opened_year: number;
   renovated_year: number | null;
-  construction_cost_usd_m: number;
+  construction_cost_usd_m: number | null;
   home_tenants: string;
   lat: number;
   lon: number;
@@ -79,9 +79,9 @@ export interface Stadium {
   history_note: string;
   capacity_tier: CapacityTier;
   capacity_rank: number;
-  record_rank: number;
+  record_rank: number | null;
   age_rank: number;
-  cost_rank: number;
+  cost_rank: number | null;
   crosslinks: StadiumCrosslink[];
 }
 

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T04:27:28.144Z",
+  "generatedAt": "2026-12-29T21:31:38.860Z",
   "counts": {
-    "stadiums": 100,
+    "stadiums": 124,
     "regions": 7,
     "sports": 6,
     "roofTypes": 4,
     "surfaces": 4,
     "eras": 5,
     "countries": 34,
-    "totalSeats": 7113384,
-    "crosslinks": 54
+    "totalSeats": 8068841,
+    "crosslinks": 69
   },
   "regions": [
     {
@@ -413,8 +413,8 @@
       "capacity_tier": "Colossus",
       "capacity_rank": 1,
       "record_rank": 5,
-      "age_rank": 97,
-      "cost_rank": 91,
+      "age_rank": 120,
+      "cost_rank": 107,
       "crosslinks": []
     },
     {
@@ -446,8 +446,8 @@
       "capacity_tier": "Colossus",
       "capacity_rank": 2,
       "record_rank": 2,
-      "age_rank": 60,
-      "cost_rank": 81,
+      "age_rank": 62,
+      "cost_rank": 95,
       "crosslinks": []
     },
     {
@@ -480,7 +480,7 @@
       "capacity_rank": 3,
       "record_rank": 14,
       "age_rank": 26,
-      "cost_rank": 66,
+      "cost_rank": 77,
       "crosslinks": [
         {
           "target_site": "school",
@@ -520,7 +520,7 @@
       "capacity_rank": 4,
       "record_rank": 16,
       "age_rank": 44,
-      "cost_rank": 58,
+      "cost_rank": 68,
       "crosslinks": []
     },
     {
@@ -553,7 +553,7 @@
       "capacity_rank": 5,
       "record_rank": 19,
       "age_rank": 17,
-      "cost_rank": 75,
+      "cost_rank": 88,
       "crosslinks": []
     },
     {
@@ -586,7 +586,7 @@
       "capacity_rank": 6,
       "record_rank": 17,
       "age_rank": 27,
-      "cost_rank": 30,
+      "cost_rank": 34,
       "crosslinks": []
     },
     {
@@ -619,7 +619,7 @@
       "capacity_rank": 7,
       "record_rank": 26,
       "age_rank": 20,
-      "cost_rank": 67,
+      "cost_rank": 78,
       "crosslinks": []
     },
     {
@@ -652,7 +652,7 @@
       "capacity_rank": 8,
       "record_rank": 20,
       "age_rank": 16,
-      "cost_rank": 51,
+      "cost_rank": 61,
       "crosslinks": []
     },
     {
@@ -685,7 +685,7 @@
       "capacity_rank": 9,
       "record_rank": 23,
       "age_rank": 21,
-      "cost_rank": 42,
+      "cost_rank": 49,
       "crosslinks": []
     },
     {
@@ -718,7 +718,7 @@
       "capacity_rank": 10,
       "record_rank": 27,
       "age_rank": 29,
-      "cost_rank": 59,
+      "cost_rank": 69,
       "crosslinks": []
     },
     {
@@ -751,7 +751,7 @@
       "capacity_rank": 11,
       "record_rank": 10,
       "age_rank": 3,
-      "cost_rank": 35,
+      "cost_rank": 41,
       "crosslinks": [
         {
           "target_site": "school",
@@ -836,8 +836,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 13,
       "record_rank": 32,
-      "age_rank": 61,
-      "cost_rank": 32,
+      "age_rank": 63,
+      "cost_rank": 38,
       "crosslinks": []
     },
     {
@@ -870,7 +870,7 @@
       "capacity_rank": 14,
       "record_rank": 31,
       "age_rank": 30,
-      "cost_rank": 76,
+      "cost_rank": 89,
       "crosslinks": []
     },
     {
@@ -902,7 +902,7 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 15,
       "record_rank": 36,
-      "age_rank": 78,
+      "age_rank": 96,
       "cost_rank": 8,
       "crosslinks": [
         {
@@ -949,7 +949,7 @@
       "capacity_rank": 16,
       "record_rank": 22,
       "age_rank": 18,
-      "cost_rank": 60,
+      "cost_rank": 70,
       "crosslinks": []
     },
     {
@@ -981,8 +981,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 17,
       "record_rank": 38,
-      "age_rank": 100,
-      "cost_rank": 14,
+      "age_rank": 124,
+      "cost_rank": 15,
       "crosslinks": []
     },
     {
@@ -1015,7 +1015,7 @@
       "capacity_rank": 18,
       "record_rank": 4,
       "age_rank": 48,
-      "cost_rank": 55,
+      "cost_rank": 65,
       "crosslinks": [
         {
           "target_site": "landmark",
@@ -1054,8 +1054,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 19,
       "record_rank": 28,
-      "age_rank": 64,
-      "cost_rank": 68,
+      "age_rank": 71,
+      "cost_rank": 79,
       "crosslinks": []
     },
     {
@@ -1087,8 +1087,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 20,
       "record_rank": 39,
-      "age_rank": 79,
-      "cost_rank": 61,
+      "age_rank": 97,
+      "cost_rank": 71,
       "crosslinks": []
     },
     {
@@ -1120,8 +1120,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 21,
       "record_rank": 6,
-      "age_rank": 56,
-      "cost_rank": 87,
+      "age_rank": 58,
+      "cost_rank": 103,
       "crosslinks": []
     },
     {
@@ -1154,7 +1154,7 @@
       "capacity_rank": 22,
       "record_rank": 29,
       "age_rank": 34,
-      "cost_rank": 77,
+      "cost_rank": 90,
       "crosslinks": [
         {
           "target_site": "school",
@@ -1226,7 +1226,7 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 24,
       "record_rank": 45,
-      "age_rank": 84,
+      "age_rank": 104,
       "cost_rank": 6,
       "crosslinks": [
         {
@@ -1267,7 +1267,7 @@
       "capacity_rank": 25,
       "record_rank": 35,
       "age_rank": 5,
-      "cost_rank": 48,
+      "cost_rank": 57,
       "crosslinks": []
     },
     {
@@ -1300,7 +1300,7 @@
       "capacity_rank": 26,
       "record_rank": 42,
       "age_rank": 11,
-      "cost_rank": 31,
+      "cost_rank": 36,
       "crosslinks": [
         {
           "target_site": "castle",
@@ -1339,8 +1339,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 27,
       "record_rank": 15,
-      "age_rank": 67,
-      "cost_rank": 15,
+      "age_rank": 75,
+      "cost_rank": 16,
       "crosslinks": [
         {
           "target_site": "bridge",
@@ -1380,7 +1380,7 @@
       "capacity_rank": 28,
       "record_rank": 47,
       "age_rank": 43,
-      "cost_rank": 33,
+      "cost_rank": 39,
       "crosslinks": []
     },
     {
@@ -1412,8 +1412,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 29,
       "record_rank": 44,
-      "age_rank": 52,
-      "cost_rank": 63,
+      "age_rank": 54,
+      "cost_rank": 74,
       "crosslinks": []
     },
     {
@@ -1446,7 +1446,7 @@
       "capacity_rank": 30,
       "record_rank": 25,
       "age_rank": 41,
-      "cost_rank": 40,
+      "cost_rank": 46,
       "crosslinks": [
         {
           "target_site": "castle",
@@ -1491,8 +1491,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 31,
       "record_rank": 48,
-      "age_rank": 65,
-      "cost_rank": 38,
+      "age_rank": 72,
+      "cost_rank": 44,
       "crosslinks": [
         {
           "target_site": "landmark",
@@ -1531,8 +1531,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 32,
       "record_rank": 50,
-      "age_rank": 69,
-      "cost_rank": 100,
+      "age_rank": 78,
+      "cost_rank": 119,
       "crosslinks": []
     },
     {
@@ -1564,7 +1564,7 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 33,
       "record_rank": 21,
-      "age_rank": 81,
+      "age_rank": 100,
       "cost_rank": 10,
       "crosslinks": []
     },
@@ -1597,8 +1597,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 34,
       "record_rank": 34,
-      "age_rank": 80,
-      "cost_rank": 37,
+      "age_rank": 98,
+      "cost_rank": 43,
       "crosslinks": [
         {
           "target_site": "landmark",
@@ -1644,7 +1644,7 @@
       "capacity_rank": 35,
       "record_rank": 1,
       "age_rank": 38,
-      "cost_rank": 28,
+      "cost_rank": 32,
       "crosslinks": [
         {
           "target_site": "landmark",
@@ -1683,8 +1683,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 36,
       "record_rank": 8,
-      "age_rank": 49,
-      "cost_rank": 78,
+      "age_rank": 50,
+      "cost_rank": 91,
       "crosslinks": []
     },
     {
@@ -1717,7 +1717,7 @@
       "capacity_rank": 37,
       "record_rank": 3,
       "age_rank": 46,
-      "cost_rank": 70,
+      "cost_rank": 83,
       "crosslinks": []
     },
     {
@@ -1749,8 +1749,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 38,
       "record_rank": 46,
-      "age_rank": 50,
-      "cost_rank": 43,
+      "age_rank": 51,
+      "cost_rank": 50,
       "crosslinks": []
     },
     {
@@ -1783,7 +1783,7 @@
       "capacity_rank": 39,
       "record_rank": 40,
       "age_rank": 25,
-      "cost_rank": 56,
+      "cost_rank": 66,
       "crosslinks": []
     },
     {
@@ -1815,8 +1815,8 @@
       "capacity_tier": "Super-Bowl",
       "capacity_rank": 40,
       "record_rank": 56,
-      "age_rank": 76,
-      "cost_rank": 41,
+      "age_rank": 93,
+      "cost_rank": 47,
       "crosslinks": [
         {
           "target_site": "castle",
@@ -1862,7 +1862,7 @@
       "capacity_rank": 41,
       "record_rank": 12,
       "age_rank": 45,
-      "cost_rank": 80,
+      "cost_rank": 94,
       "crosslinks": [
         {
           "target_site": "castle",
@@ -1907,8 +1907,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 42,
       "record_rank": 52,
-      "age_rank": 72,
-      "cost_rank": 83,
+      "age_rank": 86,
+      "cost_rank": 97,
       "crosslinks": [
         {
           "target_site": "bridge",
@@ -1954,7 +1954,7 @@
       "capacity_rank": 43,
       "record_rank": 30,
       "age_rank": 32,
-      "cost_rank": 49,
+      "cost_rank": 58,
       "crosslinks": []
     },
     {
@@ -1987,7 +1987,7 @@
       "capacity_rank": 44,
       "record_rank": 55,
       "age_rank": 12,
-      "cost_rank": 44,
+      "cost_rank": 52,
       "crosslinks": [
         {
           "target_site": "school",
@@ -2026,8 +2026,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 45,
       "record_rank": 57,
-      "age_rank": 68,
-      "cost_rank": 69,
+      "age_rank": 76,
+      "cost_rank": 80,
       "crosslinks": []
     },
     {
@@ -2059,8 +2059,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 46,
       "record_rank": 51,
-      "age_rank": 53,
-      "cost_rank": 18,
+      "age_rank": 55,
+      "cost_rank": 19,
       "crosslinks": []
     },
     {
@@ -2092,8 +2092,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 47,
       "record_rank": 59,
-      "age_rank": 66,
-      "cost_rank": 29,
+      "age_rank": 73,
+      "cost_rank": 33,
       "crosslinks": []
     },
     {
@@ -2125,7 +2125,7 @@
       "capacity_tier": "Major",
       "capacity_rank": 48,
       "record_rank": 53,
-      "age_rank": 91,
+      "age_rank": 113,
       "cost_rank": 7,
       "crosslinks": []
     },
@@ -2159,7 +2159,7 @@
       "capacity_rank": 49,
       "record_rank": 37,
       "age_rank": 40,
-      "cost_rank": 65,
+      "cost_rank": 76,
       "crosslinks": [
         {
           "target_site": "castle",
@@ -2210,8 +2210,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 50,
       "record_rank": 61,
-      "age_rank": 92,
-      "cost_rank": 47,
+      "age_rank": 114,
+      "cost_rank": 56,
       "crosslinks": []
     },
     {
@@ -2243,7 +2243,7 @@
       "capacity_tier": "Major",
       "capacity_rank": 51,
       "record_rank": 62,
-      "age_rank": 98,
+      "age_rank": 121,
       "cost_rank": 1,
       "crosslinks": []
     },
@@ -2276,8 +2276,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 52,
       "record_rank": 63,
-      "age_rank": 57,
-      "cost_rank": 27,
+      "age_rank": 59,
+      "cost_rank": 31,
       "crosslinks": []
     },
     {
@@ -2309,8 +2309,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 53,
       "record_rank": 60,
-      "age_rank": 73,
-      "cost_rank": 36,
+      "age_rank": 87,
+      "cost_rank": 42,
       "crosslinks": []
     },
     {
@@ -2343,7 +2343,7 @@
       "capacity_rank": 54,
       "record_rank": 18,
       "age_rank": 4,
-      "cost_rank": 93,
+      "cost_rank": 110,
       "crosslinks": []
     },
     {
@@ -2375,7 +2375,7 @@
       "capacity_tier": "Major",
       "capacity_rank": 55,
       "record_rank": 67,
-      "age_rank": 94,
+      "age_rank": 117,
       "cost_rank": 9,
       "crosslinks": [
         {
@@ -2416,7 +2416,7 @@
       "capacity_rank": 56,
       "record_rank": 68,
       "age_rank": 33,
-      "cost_rank": 46,
+      "cost_rank": 55,
       "crosslinks": []
     },
     {
@@ -2448,8 +2448,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 57,
       "record_rank": 69,
-      "age_rank": 95,
-      "cost_rank": 20,
+      "age_rank": 118,
+      "cost_rank": 22,
       "crosslinks": [
         {
           "target_site": "castle",
@@ -2489,7 +2489,7 @@
       "capacity_rank": 58,
       "record_rank": 24,
       "age_rank": 24,
-      "cost_rank": 88,
+      "cost_rank": 104,
       "crosslinks": [
         {
           "target_site": "bridge",
@@ -2540,7 +2540,7 @@
       "capacity_tier": "Major",
       "capacity_rank": 59,
       "record_rank": 58,
-      "age_rank": 90,
+      "age_rank": 112,
       "cost_rank": 13,
       "crosslinks": []
     },
@@ -2573,8 +2573,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 60,
       "record_rank": 70,
-      "age_rank": 71,
-      "cost_rank": 72,
+      "age_rank": 83,
+      "cost_rank": 85,
       "crosslinks": [
         {
           "target_site": "school",
@@ -2613,7 +2613,7 @@
       "capacity_tier": "Major",
       "capacity_rank": 61,
       "record_rank": 72,
-      "age_rank": 99,
+      "age_rank": 122,
       "cost_rank": 4,
       "crosslinks": []
     },
@@ -2646,8 +2646,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 62,
       "record_rank": 49,
-      "age_rank": 58,
-      "cost_rank": 25,
+      "age_rank": 60,
+      "cost_rank": 27,
       "crosslinks": []
     },
     {
@@ -2679,8 +2679,8 @@
       "capacity_tier": "Major",
       "capacity_rank": 63,
       "record_rank": 71,
-      "age_rank": 74,
-      "cost_rank": 79,
+      "age_rank": 88,
+      "cost_rank": 92,
       "crosslinks": [
         {
           "target_site": "bridge",
@@ -2718,8 +2718,8 @@
       "region_name": "Europe",
       "capacity_tier": "Major",
       "capacity_rank": 64,
-      "record_rank": 76,
-      "age_rank": 96,
+      "record_rank": 77,
+      "age_rank": 119,
       "cost_rank": 11,
       "crosslinks": []
     },
@@ -2753,7 +2753,7 @@
       "capacity_rank": 65,
       "record_rank": 64,
       "age_rank": 28,
-      "cost_rank": 94,
+      "cost_rank": 111,
       "crosslinks": []
     },
     {
@@ -2786,7 +2786,7 @@
       "capacity_rank": 66,
       "record_rank": 9,
       "age_rank": 22,
-      "cost_rank": 16,
+      "cost_rank": 17,
       "crosslinks": [
         {
           "target_site": "school",
@@ -2824,9 +2824,9 @@
       "region_name": "Europe",
       "capacity_tier": "Major",
       "capacity_rank": 67,
-      "record_rank": 77,
+      "record_rank": 78,
       "age_rank": 6,
-      "cost_rank": 39,
+      "cost_rank": 45,
       "crosslinks": []
     },
     {
@@ -2857,9 +2857,9 @@
       "region_name": "Europe",
       "capacity_tier": "Major",
       "capacity_rank": 68,
-      "record_rank": 80,
-      "age_rank": 77,
-      "cost_rank": 19,
+      "record_rank": 81,
+      "age_rank": 94,
+      "cost_rank": 20,
       "crosslinks": []
     },
     {
@@ -2892,7 +2892,7 @@
       "capacity_rank": 69,
       "record_rank": 43,
       "age_rank": 7,
-      "cost_rank": 92,
+      "cost_rank": 108,
       "crosslinks": []
     },
     {
@@ -2925,7 +2925,7 @@
       "capacity_rank": 70,
       "record_rank": 33,
       "age_rank": 31,
-      "cost_rank": 99,
+      "cost_rank": 117,
       "crosslinks": []
     },
     {
@@ -2956,8 +2956,8 @@
       "region_name": "Oceania",
       "capacity_tier": "Major",
       "capacity_rank": 71,
-      "record_rank": 78,
-      "age_rank": 93,
+      "record_rank": 79,
+      "age_rank": 116,
       "cost_rank": 12,
       "crosslinks": []
     },
@@ -2989,9 +2989,9 @@
       "region_name": "Europe",
       "capacity_tier": "Major",
       "capacity_rank": 72,
-      "record_rank": 83,
-      "age_rank": 86,
-      "cost_rank": 17,
+      "record_rank": 84,
+      "age_rank": 107,
+      "cost_rank": 18,
       "crosslinks": []
     },
     {
@@ -3022,9 +3022,9 @@
       "region_name": "Africa",
       "capacity_tier": "Major",
       "capacity_rank": 73,
-      "record_rank": 73,
-      "age_rank": 82,
-      "cost_rank": 21,
+      "record_rank": 74,
+      "age_rank": 101,
+      "cost_rank": 23,
       "crosslinks": [
         {
           "target_site": "castle",
@@ -3068,9 +3068,9 @@
       "region_name": "North America",
       "capacity_tier": "Major",
       "capacity_rank": 74,
-      "record_rank": 74,
-      "age_rank": 54,
-      "cost_rank": 90,
+      "record_rank": 75,
+      "age_rank": 56,
+      "cost_rank": 106,
       "crosslinks": []
     },
     {
@@ -3101,9 +3101,9 @@
       "region_name": "North America",
       "capacity_tier": "Major",
       "capacity_rank": 75,
-      "record_rank": 85,
+      "record_rank": 86,
       "age_rank": 47,
-      "cost_rank": 62,
+      "cost_rank": 72,
       "crosslinks": []
     },
     {
@@ -3134,9 +3134,9 @@
       "region_name": "Europe",
       "capacity_tier": "Major",
       "capacity_rank": 76,
-      "record_rank": 86,
-      "age_rank": 63,
-      "cost_rank": 57,
+      "record_rank": 87,
+      "age_rank": 70,
+      "cost_rank": 67,
       "crosslinks": []
     },
     {
@@ -3167,9 +3167,9 @@
       "region_name": "North America",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 77,
-      "record_rank": 81,
-      "age_rank": 55,
-      "cost_rank": 24,
+      "record_rank": 82,
+      "age_rank": 57,
+      "cost_rank": 26,
       "crosslinks": []
     },
     {
@@ -3200,9 +3200,9 @@
       "region_name": "South America",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 78,
-      "record_rank": 84,
+      "record_rank": 85,
       "age_rank": 36,
-      "cost_rank": 98,
+      "cost_rank": 116,
       "crosslinks": [
         {
           "target_site": "school",
@@ -3240,9 +3240,9 @@
       "region_name": "North America",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 79,
-      "record_rank": 89,
-      "age_rank": 89,
-      "cost_rank": 73,
+      "record_rank": 91,
+      "age_rank": 111,
+      "cost_rank": 86,
       "crosslinks": []
     },
     {
@@ -3273,9 +3273,9 @@
       "region_name": "Europe",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 80,
-      "record_rank": 90,
-      "age_rank": 87,
-      "cost_rank": 64,
+      "record_rank": 92,
+      "age_rank": 109,
+      "cost_rank": 75,
       "crosslinks": []
     },
     {
@@ -3306,9 +3306,9 @@
       "region_name": "Oceania",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 81,
-      "record_rank": 92,
+      "record_rank": 94,
       "age_rank": 14,
-      "cost_rank": 53,
+      "cost_rank": 63,
       "crosslinks": []
     },
     {
@@ -3341,7 +3341,7 @@
       "capacity_rank": 82,
       "record_rank": 65,
       "age_rank": 8,
-      "cost_rank": 86,
+      "cost_rank": 102,
       "crosslinks": []
     },
     {
@@ -3372,9 +3372,9 @@
       "region_name": "Europe",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 83,
-      "record_rank": 94,
-      "age_rank": 85,
-      "cost_rank": 26,
+      "record_rank": 96,
+      "age_rank": 105,
+      "cost_rank": 29,
       "crosslinks": []
     },
     {
@@ -3407,7 +3407,7 @@
       "capacity_rank": 84,
       "record_rank": 13,
       "age_rank": 9,
-      "cost_rank": 95,
+      "cost_rank": 112,
       "crosslinks": []
     },
     {
@@ -3438,9 +3438,9 @@
       "region_name": "Europe",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 85,
-      "record_rank": 93,
-      "age_rank": 75,
-      "cost_rank": 85,
+      "record_rank": 95,
+      "age_rank": 89,
+      "cost_rank": 101,
       "crosslinks": []
     },
     {
@@ -3471,9 +3471,9 @@
       "region_name": "Oceania",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 86,
-      "record_rank": 79,
+      "record_rank": 80,
       "age_rank": 10,
-      "cost_rank": 74,
+      "cost_rank": 87,
       "crosslinks": []
     },
     {
@@ -3504,9 +3504,9 @@
       "region_name": "Europe",
       "capacity_tier": "Intimate Icon",
       "capacity_rank": 87,
-      "record_rank": 87,
+      "record_rank": 88,
       "age_rank": 19,
-      "cost_rank": 96,
+      "cost_rank": 113,
       "crosslinks": []
     },
     {
@@ -3539,11 +3539,44 @@
       "capacity_rank": 88,
       "record_rank": 41,
       "age_rank": 35,
-      "cost_rank": 89,
+      "cost_rank": 105,
       "crosslinks": []
     },
     {
       "rank": 89,
+      "id": "chase-field",
+      "name": "Chase Field",
+      "city": "Phoenix",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "retractable-roof",
+      "surface_id": "artificial-turf",
+      "era_id": "late-20th-century",
+      "capacity": 48330,
+      "record_attendance": 50180,
+      "opened_year": 1998,
+      "renovated_year": null,
+      "construction_cost_usd_m": 354,
+      "home_tenants": "Arizona Diamondbacks",
+      "lat": 33.4453,
+      "lon": -112.0668,
+      "wikipedia_slug": "Chase_Field",
+      "summary": "Air-conditioned Sonoran Desert ballpark in downtown Phoenix featuring a telescoping steel retractable roof and a famous right-center swimming pool suite.",
+      "architecture_note": "Ellerbe Becket engineered six movable roof trusses driven by dual 200-horsepower cable winches that close in under five minutes, paired with massive folding outfield doors and synthetic Shaw B1K turf installed in 2019.",
+      "history_note": "Opened in March 1998 as Bank One Ballpark, Chase Field staged Game 7 of Arizona’s dramatic 2001 World Series triumph over the Yankees, the 2011 MLB All-Star Game, and the 2023 World Series.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 89,
+      "record_rank": 101,
+      "age_rank": 74,
+      "cost_rank": 54,
+      "crosslinks": []
+    },
+    {
+      "rank": 90,
       "id": "sydney-cricket-ground",
       "name": "Sydney Cricket Ground",
       "city": "Sydney",
@@ -3569,10 +3602,10 @@
       "country_iso2": "AU",
       "region_name": "Oceania",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 89,
+      "capacity_rank": 90,
       "record_rank": 54,
       "age_rank": 2,
-      "cost_rank": 50,
+      "cost_rank": 60,
       "crosslinks": [
         {
           "target_site": "landmark",
@@ -3589,7 +3622,7 @@
       ]
     },
     {
-      "rank": 90,
+      "rank": 91,
       "id": "parc-des-princes",
       "name": "Parc des Princes",
       "city": "Paris",
@@ -3615,10 +3648,10 @@
       "country_iso2": "FR",
       "region_name": "Europe",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 90,
-      "record_rank": 97,
-      "age_rank": 51,
-      "cost_rank": 82,
+      "capacity_rank": 91,
+      "record_rank": 100,
+      "age_rank": 52,
+      "cost_rank": 96,
       "crosslinks": [
         {
           "target_site": "landmark",
@@ -3635,7 +3668,7 @@
       ]
     },
     {
-      "rank": 91,
+      "rank": 92,
       "id": "arena-corinthians",
       "name": "Arena Corinthians",
       "city": "São Paulo",
@@ -3661,14 +3694,14 @@
       "country_iso2": "BR",
       "region_name": "South America",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 91,
-      "record_rank": 75,
-      "age_rank": 88,
-      "cost_rank": 34,
+      "capacity_rank": 92,
+      "record_rank": 76,
+      "age_rank": 110,
+      "cost_rank": 40,
       "crosslinks": []
     },
     {
-      "rank": 92,
+      "rank": 93,
       "id": "hanshin-koshien-stadium",
       "name": "Hanshin Koshien Stadium",
       "city": "Nishinomiya",
@@ -3694,10 +3727,10 @@
       "country_iso2": "JP",
       "region_name": "Asia",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 92,
-      "record_rank": 82,
+      "capacity_rank": 93,
+      "record_rank": 83,
       "age_rank": 23,
-      "cost_rank": 84,
+      "cost_rank": 98,
       "crosslinks": [
         {
           "target_site": "bridge",
@@ -3714,7 +3747,93 @@
       ]
     },
     {
-      "rank": 93,
+      "rank": 94,
+      "id": "t-mobile-park",
+      "name": "T-Mobile Park",
+      "city": "Seattle",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "retractable-roof",
+      "surface_id": "dirt-and-grass",
+      "era_id": "late-20th-century",
+      "capacity": 47368,
+      "record_attendance": 54097,
+      "opened_year": 1999,
+      "renovated_year": null,
+      "construction_cost_usd_m": 517,
+      "home_tenants": "Seattle Mariners",
+      "lat": 47.5914,
+      "lon": -122.3325,
+      "wikipedia_slug": "T-Mobile_Park",
+      "summary": "Open-sided Pacific Northwest ballpark in Seattle’s SoDo district sheltered by a three-panel steel umbrella roof that glides silently over natural grass.",
+      "architecture_note": "Designed by NBBJ, its 11,000-ton three-section steel canopy rolls along 128 rail wheels to shield the field from Puget Sound rain without sealing the concourses, preserving open views of downtown Seattle.",
+      "history_note": "Inaugurated as Safeco Field in July 1999 to replace the Kingdome, it hosted the 2001 and 2023 MLB All-Star Games, Mariners 116-win history in 2001, and a record 54,097 crowd at WrestleMania XIX.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 94,
+      "record_rank": 90,
+      "age_rank": 77,
+      "cost_rank": 30,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "pike-place-market",
+          "target_name": "Pike Place Market",
+          "relation_note": "Historic Elliott Bay public market located two kilometers north of Seattle’s SoDo stadium district."
+        },
+        {
+          "target_site": "landmark",
+          "target_slug": "space-needle",
+          "target_name": "Space Needle",
+          "relation_note": "Seattle’s 1962 World’s Fair observation tower anchors the skyline north of T-Mobile Park."
+        }
+      ]
+    },
+    {
+      "rank": 95,
+      "id": "coors-field",
+      "name": "Coors Field",
+      "city": "Denver",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "late-20th-century",
+      "capacity": 46897,
+      "record_attendance": 51267,
+      "opened_year": 1995,
+      "renovated_year": null,
+      "construction_cost_usd_m": 215,
+      "home_tenants": "Colorado Rockies",
+      "lat": 39.7561,
+      "lon": -104.9942,
+      "wikipedia_slug": "Coors_Field",
+      "summary": "Mile-high red-brick ballpark in Denver’s Lower Downtown district renowned for thin mountain air, expansive outfield alleys, and sweeping Front Range sunset vistas.",
+      "architecture_note": "Populous blended hand-laid brick facades and terra-cotta columbine motifs into LoDo’s warehouse grid, marking exact 5,280-foot elevation with a continuous upper-deck row of purple seats and a two-level right-field Rooftop promenade.",
+      "history_note": "Opened in April 1995, Coors Field hosted the 1998 and 2021 MLB All-Star Games, Hideo Nomo’s remarkable 1996 high-altitude no-hitter, and Colorado’s 2007 National League pennant run.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 95,
+      "record_rank": 98,
+      "age_rank": 69,
+      "cost_rank": 82,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "denver-red-rocks-amphitheatre",
+          "target_name": "Denver Red Rocks Amphitheatre",
+          "relation_note": "Natural sandstone monolith amphitheater set in the Rocky Mountain foothills southwest of Denver."
+        }
+      ]
+    },
+    {
+      "rank": 96,
       "id": "yankee-stadium",
       "name": "Yankee Stadium",
       "city": "New York City",
@@ -3740,9 +3859,9 @@
       "country_iso2": "US",
       "region_name": "North America",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 93,
-      "record_rank": 96,
-      "age_rank": 83,
+      "capacity_rank": 96,
+      "record_rank": 99,
+      "age_rank": 102,
       "cost_rank": 2,
       "crosslinks": [
         {
@@ -3760,7 +3879,7 @@
       ]
     },
     {
-      "rank": 94,
+      "rank": 97,
       "id": "tokyo-dome",
       "name": "Tokyo Dome",
       "city": "Tokyo",
@@ -3786,10 +3905,10 @@
       "country_iso2": "JP",
       "region_name": "Asia",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 94,
-      "record_rank": 88,
-      "age_rank": 59,
-      "cost_rank": 54,
+      "capacity_rank": 97,
+      "record_rank": 89,
+      "age_rank": 61,
+      "cost_rank": 64,
       "crosslinks": [
         {
           "target_site": "school",
@@ -3800,7 +3919,86 @@
       ]
     },
     {
-      "rank": 95,
+      "rank": 98,
+      "id": "angel-stadium",
+      "name": "Angel Stadium",
+      "city": "Anaheim",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "mid-century",
+      "capacity": 45517,
+      "record_attendance": 64406,
+      "opened_year": 1966,
+      "renovated_year": 1998,
+      "construction_cost_usd_m": 24,
+      "home_tenants": "Los Angeles Angels",
+      "lat": 33.8003,
+      "lon": -117.8828,
+      "wikipedia_slug": "Angel_Stadium",
+      "summary": "Major League Baseball’s fourth-oldest active ballpark, anchoring Orange County in Anaheim with its 230-foot haloed A-frame scoreboard and center-field waterfall geyser.",
+      "architecture_note": "Originally built by Noble W. Herzberg in 1966 and enclosed for the NFL Rams in 1980, a 1998 redesign by HOK Sport and Robert A. M. Stern stripped away the outer football decks to restore an open baseball vista.",
+      "history_note": "Affectionately called \"The Big A,\" the stadium has hosted three MLB All-Star Games (1967, 1989, 2010) and the Angels’ dramatic seven-game 2002 World Series championship victory over San Francisco.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 98,
+      "record_rank": 73,
+      "age_rank": 49,
+      "cost_rank": 120,
+      "crosslinks": []
+    },
+    {
+      "rank": 99,
+      "id": "busch-stadium",
+      "name": "Busch Stadium",
+      "city": "St. Louis",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 44383,
+      "record_attendance": 48581,
+      "opened_year": 2006,
+      "renovated_year": null,
+      "construction_cost_usd_m": 365,
+      "home_tenants": "St. Louis Cardinals",
+      "lat": 38.6225,
+      "lon": -90.193,
+      "wikipedia_slug": "Busch_Stadium",
+      "summary": "Downtown St. Louis red-brick baseball theater engineered with an open northeastern outfield gap that frames the 192-meter stainless-steel Gateway Arch.",
+      "architecture_note": "Populous replaced the enclosed circular 1966 multipurpose bowl with warm Missouri brick arches, exposed dark-green steel trusses, and tiered bridge-inspired balconies linked directly to Ballpark Village.",
+      "history_note": "Opened in April 2006, third-generation Busch Stadium delivered a World Series title in its inaugural season, hosted the 2009 MLB All-Star Game, David Freese’s iconic 2011 World Series Game 6 heroics, and the 2017 NHL Winter Classic.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 99,
+      "record_rank": 103,
+      "age_rank": 95,
+      "cost_rank": 51,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "gateway-arch",
+          "target_name": "Gateway Arch",
+          "relation_note": "Eero Saarinen’s 192-meter stainless-steel arch rises directly beyond Busch Stadium’s open center-field concourse."
+        },
+        {
+          "target_site": "landmark",
+          "target_slug": "st-louis-union-station",
+          "target_name": "St. Louis Union Station",
+          "relation_note": "Historic Romanesque Revival rail terminal standing one kilometer west in downtown St. Louis."
+        }
+      ]
+    },
+    {
+      "rank": 100,
       "id": "estadio-nacional-de-lima",
       "name": "Estadio Nacional de Lima",
       "city": "Lima",
@@ -3826,10 +4024,10 @@
       "country_iso2": "PE",
       "region_name": "South America",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 95,
-      "record_rank": 91,
+      "capacity_rank": 100,
+      "record_rank": 93,
       "age_rank": 39,
-      "cost_rank": 97,
+      "cost_rank": 114,
       "crosslinks": [
         {
           "target_site": "landmark",
@@ -3840,7 +4038,159 @@
       ]
     },
     {
-      "rank": 96,
+      "rank": 101,
+      "id": "citizens-bank-park",
+      "name": "Citizens Bank Park",
+      "city": "Philadelphia",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 42901,
+      "record_attendance": 48206,
+      "opened_year": 2004,
+      "renovated_year": null,
+      "construction_cost_usd_m": 458,
+      "home_tenants": "Philadelphia Phillies",
+      "lat": 39.9058,
+      "lon": -75.1667,
+      "wikipedia_slug": "Citizens_Bank_Park",
+      "summary": "South Philadelphia baseball cauldron famous for raucous October crowds, split-level bullpens, Ashburn Alley boardwalk concessions, and a swinging neon Liberty Bell.",
+      "architecture_note": "EwingCole and HOK Sport crafted an angular brick-and-steel bowl set 23 feet below street grade so fans enter directly onto a 360-degree main concourse with uninterrupted views of the diamond and downtown skyline.",
+      "history_note": "Inaugurated in April 2004 to replace Veterans Stadium, it witnessed the Phillies’ rain-split 2008 World Series clincher, Roy Halladay’s 2010 postseason no-hitter, the 2012 NHL Winter Classic, and the 2026 MLB All-Star Game.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 101,
+      "record_rank": 104,
+      "age_rank": 91,
+      "cost_rank": 35,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "independence-hall",
+          "target_name": "Independence Hall",
+          "relation_note": "Birthplace of the Declaration of Independence located six kilometers north in Old City Philadelphia."
+        },
+        {
+          "target_site": "landmark",
+          "target_slug": "liberty-bell",
+          "target_name": "Liberty Bell",
+          "relation_note": "Historic Philadelphia icon echoed by the neon Liberty Bell that rings above Citizens Bank Park after home runs."
+        }
+      ]
+    },
+    {
+      "rank": 102,
+      "id": "oriole-park-at-camden-yards",
+      "name": "Oriole Park at Camden Yards",
+      "city": "Baltimore",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "late-20th-century",
+      "capacity": 42455,
+      "record_attendance": 49828,
+      "opened_year": 1992,
+      "renovated_year": null,
+      "construction_cost_usd_m": 110,
+      "home_tenants": "Baltimore Orioles",
+      "lat": 39.2839,
+      "lon": -76.6217,
+      "wikipedia_slug": "Oriole_Park_at_Camden_Yards",
+      "summary": "Revolutionary downtown Baltimore ballpark whose red-brick facade and preserved 1899 B&O Warehouse launched Major League Baseball’s retro-classic stadium movement.",
+      "architecture_note": "HOK Sport and urban designer Janet Marie Smith integrated the 1,016-foot brick B&O Railroad Warehouse directly behind right field along Eutaw Street, replacing concrete multipurpose symmetry with steel trusses and asymmetric walls.",
+      "history_note": "Opened in April 1992 steps from Babe Ruth’s birthplace, Camden Yards hosted the 1993 MLB All-Star Game, Cal Ripken Jr.’s record-breaking 2,131st consecutive game in September 1995, and a 1995 papal Mass.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 102,
+      "record_rank": 102,
+      "age_rank": 67,
+      "cost_rank": 109,
+      "crosslinks": []
+    },
+    {
+      "rank": 103,
+      "id": "great-american-ball-park",
+      "name": "Great American Ball Park",
+      "city": "Cincinnati",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 42319,
+      "record_attendance": 44599,
+      "opened_year": 2003,
+      "renovated_year": null,
+      "construction_cost_usd_m": null,
+      "home_tenants": "Cincinnati Reds",
+      "lat": 39.0974,
+      "lon": -84.5066,
+      "wikipedia_slug": "Great_American_Ball_Park",
+      "summary": "Riverfront Cincinnati ballpark perched along the Ohio River with twin flame-belching steamboat smokestacks and an open concourse gap framing downtown towers.",
+      "architecture_note": "HOK Sport and GBBN Architects carved a wide third-base \"Crosley Terrace\" and western skyline notch into the sandstone-and-steel grandstand while crowning right-center with a riverboat pavilion and 14-bat smokestack monument.",
+      "history_note": "Opened in March 2003 beside the former Riverfront Stadium footprint, it connects directly to the Reds Hall of Fame and Museum and staged the electric 2015 MLB All-Star Game and Home Run Derby won by Todd Frazier.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 103,
+      "record_rank": 114,
+      "age_rank": 90,
+      "cost_rank": null,
+      "crosslinks": []
+    },
+    {
+      "rank": 104,
+      "id": "citi-field",
+      "name": "Citi Field",
+      "city": "New York City",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 41922,
+      "record_attendance": 45186,
+      "opened_year": 2009,
+      "renovated_year": null,
+      "construction_cost_usd_m": null,
+      "home_tenants": "New York Mets",
+      "lat": 40.7571,
+      "lon": -73.8458,
+      "wikipedia_slug": "Citi_Field",
+      "summary": "Queens ballpark in Flushing Meadows–Corona Park pairing an Ebbets Field–inspired arched brick rotunda with the mechanical Home Run Apple beyond center field.",
+      "architecture_note": "Populous anchored the main entrance with the soaring Jackie Robinson Rotunda clad in cast stone and brick arches, leading to a steel-bridge outfield promenade and one of baseball’s largest high-definition scoreboards.",
+      "history_note": "Inaugurated in April 2009 adjacent to the demolished Shea Stadium site, Citi Field hosted the 2013 MLB All-Star Game, the 2015 World Series, the 2018 NHL Winter Classic, and periodic MLS fixtures.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 104,
+      "record_rank": 113,
+      "age_rank": 103,
+      "cost_rank": null,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "empire-state-building",
+          "target_name": "Empire State Building",
+          "relation_note": "Midtown Manhattan’s Art Deco icon rising across the East River west of Flushing Meadows."
+        }
+      ]
+    },
+    {
+      "rank": 105,
       "id": "oracle-park",
       "name": "Oracle Park",
       "city": "San Francisco",
@@ -3866,10 +4216,10 @@
       "country_iso2": "US",
       "region_name": "North America",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 96,
-      "record_rank": 99,
-      "age_rank": 70,
-      "cost_rank": 45,
+      "capacity_rank": 105,
+      "record_rank": 118,
+      "age_rank": 79,
+      "cost_rank": 53,
       "crosslinks": [
         {
           "target_site": "bridge",
@@ -3880,7 +4230,40 @@
       ]
     },
     {
-      "rank": 97,
+      "rank": 106,
+      "id": "american-family-field",
+      "name": "American Family Field",
+      "city": "Milwaukee",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "retractable-roof",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 41900,
+      "record_attendance": 46641,
+      "opened_year": 2001,
+      "renovated_year": null,
+      "construction_cost_usd_m": 400,
+      "home_tenants": "Milwaukee Brewers",
+      "lat": 43.0284,
+      "lon": -87.971,
+      "wikipedia_slug": "American_Family_Field",
+      "summary": "Milwaukee’s Menomonee Valley baseball landmark crowned by North America’s only fan-shaped retractable roof, enabling year-round tailgating and natural-grass baseball.",
+      "architecture_note": "HKS, NBBJ, and Eppstein Uhen engineered five arched steel roof wedges weighing 12,000 tons that pivot from a central pin behind home plate like a folding hand fan in ten minutes above glass outfield wall panels.",
+      "history_note": "Opened in April 2001 as Miller Park to succeed Milwaukee County Stadium and renamed in 2021, it staged the 2002 MLB All-Star Game, a neutral-site 2008 no-hitter by Carlos Zambrano, and multiple Brewers postseason runs.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 106,
+      "record_rank": 109,
+      "age_rank": 84,
+      "cost_rank": 48,
+      "crosslinks": []
+    },
+    {
+      "rank": 107,
       "id": "wrigley-field",
       "name": "Wrigley Field",
       "city": "Chicago",
@@ -3906,10 +4289,10 @@
       "country_iso2": "US",
       "region_name": "North America",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 97,
-      "record_rank": 95,
+      "capacity_rank": 107,
+      "record_rank": 97,
       "age_rank": 15,
-      "cost_rank": 22,
+      "cost_rank": 24,
       "crosslinks": [
         {
           "target_site": "school",
@@ -3920,7 +4303,7 @@
       ]
     },
     {
-      "rank": 98,
+      "rank": 108,
       "id": "rogers-centre",
       "name": "Rogers Centre",
       "city": "Toronto",
@@ -3946,10 +4329,10 @@
       "country_iso2": "CA",
       "region_name": "North America",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 98,
+      "capacity_rank": 108,
       "record_rank": 66,
-      "age_rank": 62,
-      "cost_rank": 23,
+      "age_rank": 64,
+      "cost_rank": 25,
       "crosslinks": [
         {
           "target_site": "school",
@@ -3960,7 +4343,378 @@
       ]
     },
     {
-      "rank": 99,
+      "rank": 109,
+      "id": "nationals-park",
+      "name": "Nationals Park",
+      "city": "Washington, D.C.",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 41376,
+      "record_attendance": 45966,
+      "opened_year": 2008,
+      "renovated_year": null,
+      "construction_cost_usd_m": 611,
+      "home_tenants": "Washington Nationals",
+      "lat": 38.8728,
+      "lon": -77.0075,
+      "wikipedia_slug": "Nationals_Park",
+      "summary": "Sleek glass-and-limestone riverfront ballpark along the Anacostia River in Southeast Washington, celebrated as America’s first LEED Silver–certified major professional stadium.",
+      "architecture_note": "HOK Sport and Devrouax & Purnell departed from brick retro nostalgia with crisp white precast concrete, light structural steel, and open upper-deck sightlines toward the U.S. Capitol dome up South Capitol Street.",
+      "history_note": "Opened in March 2008 to anchor Navy Yard’s urban revival, Nationals Park hosted the 2015 NHL Winter Classic, the 2018 MLB All-Star Game, and Washington’s first World Series games in 86 years during the 2019 title run.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 109,
+      "record_rank": 110,
+      "age_rank": 99,
+      "cost_rank": 21,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "u-s-capitol",
+          "target_name": "U.S. Capitol",
+          "relation_note": "Neoclassical Capitol dome visible from Nationals Park’s upper deck straight up South Capitol Street."
+        }
+      ]
+    },
+    {
+      "rank": 110,
+      "id": "daikin-park",
+      "name": "Daikin Park",
+      "city": "Houston",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "retractable-roof",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 41168,
+      "record_attendance": 44203,
+      "opened_year": 2000,
+      "renovated_year": 2017,
+      "construction_cost_usd_m": 250,
+      "home_tenants": "Houston Astros",
+      "lat": 29.757,
+      "lon": -95.3555,
+      "wikipedia_slug": "Daikin_Park",
+      "summary": "Downtown Houston retractable-roof ballpark built into historic 1911 Union Station, famed for the shallow Crawford Boxes in left field and its track-mounted replica locomotive.",
+      "architecture_note": "Populous preserved Union Station’s Beaux-Arts brick lobby as the main entrance while spanning a three-panel 242-foot-high sliding roof and 50,000 square feet of west-wall glass over natural Seashore Paspalum turf.",
+      "history_note": "Opened in 2000 and known for over two decades as Minute Maid Park before becoming Daikin Park in January 2025, it has hosted five World Series (including Houston’s 2017 and 2022 titles), the 2004 All-Star Game, and 2026 World Baseball Classic pool play.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 110,
+      "record_rank": 115,
+      "age_rank": 80,
+      "cost_rank": 73,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "space-center-houston",
+          "target_name": "Space Center Houston",
+          "relation_note": "NASA’s Apollo and Johnson Space Center visitor complex inspiring the Houston Astros’ name southeast of downtown."
+        }
+      ]
+    },
+    {
+      "rank": 111,
+      "id": "truist-park",
+      "name": "Truist Park",
+      "city": "Atlanta",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "modern",
+      "capacity": 41108,
+      "record_attendance": 43619,
+      "opened_year": 2017,
+      "renovated_year": null,
+      "construction_cost_usd_m": null,
+      "home_tenants": "Atlanta Braves",
+      "lat": 33.8907,
+      "lon": -84.4676,
+      "wikipedia_slug": "Truist_Park",
+      "summary": "Intimate brick-and-limestone ballpark northwest of downtown Atlanta designed hand-in-hand with The Battery Atlanta mixed-use plaza and shaded by a deep cantilevered canopy.",
+      "architecture_note": "Populous pulled middle and upper seating decks forward over the lower bowl while extending an oversized steel shade canopy that shelters roughly 60 percent of spectators from Georgia’s summer sun.",
+      "history_note": "Opened in April 2017 as SunTrust Park and renamed Truist Park in 2020, it staged Atlanta’s 2021 World Series championship run and hosted the 2025 MLB All-Star Game.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 111,
+      "record_rank": 116,
+      "age_rank": 115,
+      "cost_rank": null,
+      "crosslinks": []
+    },
+    {
+      "rank": 112,
+      "id": "comerica-park",
+      "name": "Comerica Park",
+      "city": "Detroit",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 41083,
+      "record_attendance": 45280,
+      "opened_year": 2000,
+      "renovated_year": null,
+      "construction_cost_usd_m": 300,
+      "home_tenants": "Detroit Tigers",
+      "lat": 42.3391,
+      "lon": -83.0487,
+      "wikipedia_slug": "Comerica_Park",
+      "summary": "Spacious downtown Detroit ballpark along Woodward Avenue celebrated for sculpted Bengal tiger guardians, a baseball-themed carousel, and panoramic Art Deco skyline views.",
+      "architecture_note": "Populous, SHG, and the Rockwell Group sank the field below street grade so low single-deck outfield walls open wide toward Detroit’s historic skyscrapers, accented by a center-field liquid-fireworks fountain.",
+      "history_note": "Opened on a snowy April afternoon in 2000 to succeed historic Tiger Stadium, Comerica Park hosted the 2005 MLB All-Star Game and the 2006 and 2012 World Series.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 112,
+      "record_rank": 111,
+      "age_rank": 81,
+      "cost_rank": 59,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "ambassador-bridge",
+          "target_name": "Ambassador Bridge",
+          "relation_note": "Historic suspension crossing spanning the Detroit River four kilometers southwest of Comerica Park."
+        }
+      ]
+    },
+    {
+      "rank": 113,
+      "id": "rate-field",
+      "name": "Rate Field",
+      "city": "Chicago",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "late-20th-century",
+      "capacity": 40615,
+      "record_attendance": 47754,
+      "opened_year": 1991,
+      "renovated_year": 2019,
+      "construction_cost_usd_m": 137,
+      "home_tenants": "Chicago White Sox",
+      "lat": 41.83,
+      "lon": -87.634,
+      "wikipedia_slug": "Rate_Field",
+      "summary": "South Side Chicago ballpark in Armour Square featuring pinwheel fireworks scoreboards, outfield concourse player statues, and renovated retro-inspired upper-deck canopies.",
+      "architecture_note": "Originally completed by HOK Sport in 1991 as the last modern pre-Camden Yards concrete ballpark, HKS removed 6,600 top-row seats in the 2000s to install a flat steel truss roof, dark green seating, and fan boardwalks.",
+      "history_note": "Opened in April 1991 across 35th Street from old Comiskey Park and rebranded from Guaranteed Rate Field to Rate Field late in 2024, it staged the 2003 All-Star Game, the White Sox’s 2005 World Series run, and Mark Buehrle’s 2009 perfect game.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 113,
+      "record_rank": 107,
+      "age_rank": 66,
+      "cost_rank": 100,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "willis-tower-sears-tower",
+          "target_name": "Willis Tower (Sears Tower)",
+          "relation_note": "110-story bundled-tube skyscraper anchoring the Chicago Loop skyline directly north of Rate Field."
+        },
+        {
+          "target_site": "school",
+          "target_slug": "university-of-chicago",
+          "target_name": "University of Chicago",
+          "relation_note": "Major South Side research university situated in Hyde Park east of Rate Field."
+        }
+      ]
+    },
+    {
+      "rank": 114,
+      "id": "globe-life-field",
+      "name": "Globe Life Field",
+      "city": "Arlington",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "retractable-roof",
+      "surface_id": "artificial-turf",
+      "era_id": "modern",
+      "capacity": 40300,
+      "record_attendance": 43598,
+      "opened_year": 2020,
+      "renovated_year": null,
+      "construction_cost_usd_m": 1100,
+      "home_tenants": "Texas Rangers",
+      "lat": 32.7474,
+      "lon": -97.0842,
+      "wikipedia_slug": "Globe_Life_Field",
+      "summary": "Major League Baseball’s newest permanent ballpark, delivering climate-controlled summer baseball in Arlington beneath a 5.5-acre single-panel translucent retractable roof.",
+      "architecture_note": "HKS combined Texas limestone-and-brick arches with a 240,000-square-foot steel-and-ETFE roof panel rolling westward along heavy crane rails, flooding the sunken synthetic-turf diamond with diffused natural light even when sealed.",
+      "history_note": "Opened in July 2020, Globe Life Field immediately hosted the neutral-site 2020 NLCS and World Series, witnessed the Rangers’ first franchise World Series title in 2023, and staged the 2024 MLB All-Star Game.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 114,
+      "record_rank": 117,
+      "age_rank": 123,
+      "cost_rank": 14,
+      "crosslinks": []
+    },
+    {
+      "rank": 115,
+      "id": "petco-park",
+      "name": "Petco Park",
+      "city": "San Diego",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 39860,
+      "record_attendance": 47773,
+      "opened_year": 2004,
+      "renovated_year": null,
+      "construction_cost_usd_m": 450,
+      "home_tenants": "San Diego Padres",
+      "lat": 32.7073,
+      "lon": -117.1566,
+      "wikipedia_slug": "Petco_Park",
+      "summary": "Sun-drenched downtown San Diego ballpark built directly around the historic 1909 Western Metal Supply Co. brick building, whose corner forms the left-field foul pole.",
+      "architecture_note": "Antoine Predock and Populous clad the open-concourse garden stadium in warm Indian sandstone, white stucco, and marine-blue steel overlooking San Diego Bay, crowned north of center field by the grassy Gallagher Square park.",
+      "history_note": "Opened in April 2004 to anchor East Village’s redevelopment, Petco Park hosted the inaugural 2006 World Baseball Classic Finals, the 2016 MLB All-Star Game, and record 47,773-fan postseason crowds in October 2024.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 115,
+      "record_rank": 106,
+      "age_rank": 92,
+      "cost_rank": 37,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "coronado-bridge",
+          "target_name": "Coronado Bridge",
+          "relation_note": "Sweeping blue box-girder bridge curving across San Diego Bay just south of Petco Park."
+        }
+      ]
+    },
+    {
+      "rank": 116,
+      "id": "pnc-park",
+      "name": "PNC Park",
+      "city": "Pittsburgh",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 38747,
+      "record_attendance": 42633,
+      "opened_year": 2001,
+      "renovated_year": null,
+      "construction_cost_usd_m": 216,
+      "home_tenants": "Pittsburgh Pirates",
+      "lat": 40.4469,
+      "lon": -80.0058,
+      "wikipedia_slug": "PNC_Park",
+      "summary": "Intimate two-deck Allegheny River jewel in Pittsburgh widely acclaimed for the most dramatic downtown skyline and yellow suspension-bridge backdrop in baseball.",
+      "architecture_note": "Populous and L.D. Astorino limited the grandstand to two tiers so the highest seat sits just 88 feet above the Kentucky bluegrass, pairing Kasota limestone masonry with a 21-foot right-field wall honoring Roberto Clemente.",
+      "history_note": "Opened in March 2001 along the North Shore beside the pedestrian-only game-day Roberto Clemente Bridge, PNC Park hosted the 2006 MLB All-Star Game and roaring \"Blackout\" National League Wild Card nights.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 116,
+      "record_rank": 119,
+      "age_rank": 85,
+      "cost_rank": 81,
+      "crosslinks": []
+    },
+    {
+      "rank": 117,
+      "id": "target-field",
+      "name": "Target Field",
+      "city": "Minneapolis",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "modern",
+      "capacity": 38544,
+      "record_attendance": null,
+      "opened_year": 2010,
+      "renovated_year": null,
+      "construction_cost_usd_m": 545,
+      "home_tenants": "Minnesota Twins",
+      "lat": 44.9817,
+      "lon": -93.2781,
+      "wikipedia_slug": "Target_Field",
+      "summary": "Compact Minnesota limestone ballpark wedged onto an eight-acre downtown Minneapolis rail parcel, returning outdoor baseball to the Twin Cities after twenty-eight indoor seasons.",
+      "architecture_note": "Populous and HGA cantilevered undulating steel canopies and radiant concourse heaters over textured yellow Mankato-Kasota limestone walls, achieving LEED Silver certification on one of MLB’s tightest urban footprints.",
+      "history_note": "Inaugurated in April 2010 to replace the Hubert H. Humphrey Metrodome, Target Field hosted the 2014 MLB All-Star Game and the sub-zero 2022 NHL Winter Classic at minus-5.7 degrees Fahrenheit.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 117,
+      "record_rank": null,
+      "age_rank": 106,
+      "cost_rank": 28,
+      "crosslinks": []
+    },
+    {
+      "rank": 118,
+      "id": "kauffman-stadium",
+      "name": "Kauffman Stadium",
+      "city": "Kansas City",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "mid-century",
+      "capacity": 38053,
+      "record_attendance": 42633,
+      "opened_year": 1973,
+      "renovated_year": 2009,
+      "construction_cost_usd_m": 70,
+      "home_tenants": "Kansas City Royals",
+      "lat": 39.0515,
+      "lon": -94.4805,
+      "wikipedia_slug": "Kauffman_Stadium",
+      "summary": "Mid-century modernist baseball showcase in Kansas City’s Truman Sports Complex, celebrated for its 322-foot cascading outfield Water Spectacular and crown-topped scoreboard.",
+      "architecture_note": "Kivett and Myers rejected the 1970s cookie-cutter multipurpose trend to sculpt sweeping concrete sideline wings and twin spiral ramps for baseball alone, enhanced in 2009 by Populous with wraparound outfield boardwalks.",
+      "history_note": "Opened in April 1973 as Royals Stadium and renamed for founder Ewing Kauffman in 1993, \"The K\" hosted the 1973 and 2012 MLB All-Star Games and Kansas City’s 1985 and 2015 World Series championships.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 118,
+      "record_rank": 120,
+      "age_rank": 53,
+      "cost_rank": 115,
+      "crosslinks": []
+    },
+    {
+      "rank": 119,
       "id": "fenway-park",
       "name": "Fenway Park",
       "city": "Boston",
@@ -3986,10 +4740,10 @@
       "country_iso2": "US",
       "region_name": "North America",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 99,
-      "record_rank": 98,
+      "capacity_rank": 119,
+      "record_rank": 108,
       "age_rank": 13,
-      "cost_rank": 52,
+      "cost_rank": 62,
       "crosslinks": [
         {
           "target_site": "school",
@@ -4006,7 +4760,73 @@
       ]
     },
     {
-      "rank": 100,
+      "rank": 120,
+      "id": "loandepot-park",
+      "name": "loanDepot park",
+      "city": "Miami",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "retractable-roof",
+      "surface_id": "artificial-turf",
+      "era_id": "modern",
+      "capacity": 36742,
+      "record_attendance": 37446,
+      "opened_year": 2012,
+      "renovated_year": null,
+      "construction_cost_usd_m": null,
+      "home_tenants": "Miami Marlins",
+      "lat": 25.778,
+      "lon": -80.2196,
+      "wikipedia_slug": "LoanDepot_Park",
+      "summary": "Contemporary white-stucco and glass retractable-roof ballpark in Miami’s Little Havana neighborhood built on the historic footprint of the Miami Orange Bowl.",
+      "architecture_note": "Populous broke from retro ballpark conventions with tropical modernist curves, three independent hurricane-rated sliding roof panels, and six pivoting 60-foot glass left-field panels framing the downtown Miami skyline.",
+      "history_note": "Opened in 2012 as Marlins Park and renamed loanDepot park in 2021, it hosted the 2017 MLB All-Star Game, the 2023 World Baseball Classic championship clash between Japan and Team USA, and the 2026 NHL Winter Classic.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 120,
+      "record_rank": 121,
+      "age_rank": 108,
+      "cost_rank": null,
+      "crosslinks": []
+    },
+    {
+      "rank": 121,
+      "id": "progressive-field",
+      "name": "Progressive Field",
+      "city": "Cleveland",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "late-20th-century",
+      "capacity": 34830,
+      "record_attendance": 45274,
+      "opened_year": 1994,
+      "renovated_year": 2025,
+      "construction_cost_usd_m": 175,
+      "home_tenants": "Cleveland Guardians",
+      "lat": 41.4959,
+      "lon": -81.6853,
+      "wikipedia_slug": "Progressive_Field",
+      "summary": "Downtown Cleveland Gateway ballpark distinguished by nineteen towering toothbrush-shaped vertical light stanchions, its 19-foot left-field wall, and 455 consecutive 1990s sellouts.",
+      "architecture_note": "HOK Sport echoed Cleveland’s steel bridges in white exposed structural trusses and asymmetric octagonal field corners, while 2015–2025 renovations opened upper-deck terraces toward the city skyline.",
+      "history_note": "Inaugurated in April 1994 as Jacobs Field, it hosted the 1997 and 2019 MLB All-Star Games along with the 1995, 1997, and 10-inning 2016 World Series Game 7 thriller.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 121,
+      "record_rank": 112,
+      "age_rank": 68,
+      "cost_rank": 93,
+      "crosslinks": []
+    },
+    {
+      "rank": 122,
       "id": "lords-cricket-ground",
       "name": "Lord's Cricket Ground",
       "city": "London",
@@ -4032,10 +4852,10 @@
       "country_iso2": "GB",
       "region_name": "Europe",
       "capacity_tier": "Intimate Icon",
-      "capacity_rank": 100,
-      "record_rank": 100,
+      "capacity_rank": 122,
+      "record_rank": 122,
       "age_rank": 1,
-      "cost_rank": 71,
+      "cost_rank": 84,
       "crosslinks": [
         {
           "target_site": "castle",
@@ -4044,6 +4864,79 @@
           "relation_note": "Two defining London heritage institutions separated by six kilometers along the Thames corridor."
         }
       ]
+    },
+    {
+      "rank": 123,
+      "id": "tropicana-field",
+      "name": "Tropicana Field",
+      "city": "St. Petersburg",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "fixed-dome",
+      "surface_id": "artificial-turf",
+      "era_id": "late-20th-century",
+      "capacity": 25025,
+      "record_attendance": 48044,
+      "opened_year": 1990,
+      "renovated_year": 2025,
+      "construction_cost_usd_m": 138,
+      "home_tenants": "Tampa Bay Rays",
+      "lat": 27.7681,
+      "lon": -82.6529,
+      "wikipedia_slug": "Tropicana_Field",
+      "summary": "Major League Baseball’s sole fixed-dome stadium, anchoring St. Petersburg under a slanted cable-stayed translucent canopy restored for the Rays’ April 2026 homecoming.",
+      "architecture_note": "Engineered with a tilted six-acre PTFE-coated fiberglass roof suspended by 180 miles of steel cables and four overhead catwalk rings to cut Gulf Coast cooling loads; all 24 roof panels were replaced in late 2025 after Hurricane Milton.",
+      "history_note": "Opened in March 1990 and welcoming the expansion Rays in 1998, \"The Trop\" staged the 1999 NCAA Final Four, the 2008 World Series, and reopened on April 6, 2026 after a temporary 2025 exile at Tampa’s Steinbrenner Field.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 123,
+      "record_rank": 105,
+      "age_rank": 65,
+      "cost_rank": 99,
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "sunshine-skyway-bridge",
+          "target_name": "Sunshine Skyway Bridge",
+          "relation_note": "Yellow cable-stayed concrete span crossing the mouth of Tampa Bay south of St. Petersburg."
+        }
+      ]
+    },
+    {
+      "rank": 124,
+      "id": "sutter-health-park",
+      "name": "Sutter Health Park",
+      "city": "West Sacramento",
+      "country_id": "us",
+      "region_id": "north-america",
+      "primary_sport_id": "baseball",
+      "roof_type_id": "open-air",
+      "surface_id": "dirt-and-grass",
+      "era_id": "2000s",
+      "capacity": 14014,
+      "record_attendance": null,
+      "opened_year": 2000,
+      "renovated_year": 2025,
+      "construction_cost_usd_m": 46.5,
+      "home_tenants": "Athletics / Sacramento River Cats",
+      "lat": 38.5802,
+      "lon": -121.5131,
+      "wikipedia_slug": "Sutter_Health_Park",
+      "summary": "Intimate riverside ballpark in West Sacramento overlooking the golden Tower Bridge, serving from 2025 through 2027 as the temporary Major League home of the Athletics.",
+      "architecture_note": "Designed by HNTB with a single-deck brick-and-steel grandstand supplemented by grassy outfield berms, the venue added a two-story left-field MLB clubhouse, upgraded field drainage, and expanded video boards ahead of 2025.",
+      "history_note": "Opened in May 2000 as Raley Field for the Triple-A Sacramento River Cats and renamed in 2019, it hosted its inaugural Major League regular-season game on March 31, 2025 while the Athletics’ Las Vegas stadium rises.",
+      "country_name": "United States",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "capacity_tier": "Intimate Icon",
+      "capacity_rank": 124,
+      "record_rank": null,
+      "age_rank": 82,
+      "cost_rank": 118,
+      "crosslinks": []
     }
   ]
 }
