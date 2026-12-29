@@ -1,0 +1,55 @@
+stadium_id,target_site,target_slug,target_name,relation_note
+michigan-stadium,school,university-of-michigan,University of Michigan,Home football venue of the Michigan Wolverines in Ann Arbor.
+melbourne-cricket-ground,school,university-of-melbourne,University of Melbourne,Located two kilometers southeast of the University of Melbourne campus in Yarra Park.
+sydney-cricket-ground,school,university-of-sydney,University of Sydney,Historic cricket and oval ground three kilometers east of the University of Sydney.
+sydney-cricket-ground,landmark,sydney-opera-house,Sydney Opera House,Iconic Sydney harbourside architectural landmark four kilometers north of the SCG.
+accor-stadium,bridge,sydney-harbour-bridge,Sydney Harbour Bridge,Flagship Sydney engineering icon linked by Olympic rail corridor to Sydney Olympic Park.
+camp-nou,landmark,sagrada-familia,Sagrada Família,Antoni Gaudí's Catalan basilica located across Barcelona from FC Barcelona's home ground.
+camp-nou,school,university-of-barcelona,University of Barcelona,Major Catalan research university located along Diagonal Avenue near Camp Nou.
+wembley-stadium,bridge,tower-bridge,Tower Bridge,Iconic London Thames landmark connected via Jubilee and Metropolitan rail lines to Wembley.
+wembley-stadium,castle,tower-of-london,Tower of London,Historic Norman royal fortress across London from English football's national stadium.
+lords-cricket-ground,castle,tower-of-london,Tower of London,Two defining London heritage institutions separated by six kilometers along the Thames corridor.
+twickenham-stadium,castle,windsor-castle,Windsor Castle,Royal Berkshire fortress sitting west along the Thames valley from England's rugby HQ.
+old-trafford,school,university-of-manchester,University of Manchester,Major British research university located four kilometers east of Old Trafford.
+murrayfield-stadium,castle,edinburgh-castle,Edinburgh Castle,Volcanic-rock fortress towering three kilometers east of Scotland's national rugby stadium.
+murrayfield-stadium,bridge,forth-bridge,Forth Bridge,UNESCO cantilever rail bridge spanning the Firth of Forth just northwest of Murrayfield.
+murrayfield-stadium,school,university-of-edinburgh,University of Edinburgh,Historic Scottish university located across central Edinburgh from Murrayfield Stadium.
+estadio-azteca,landmark,teotihuacan-pyramid-of-the-sun,Teotihuacán (Pyramid of the Sun),Ancient Mesoamerican monumental complex located northeast of Mexico City's Estadio Azteca.
+maracana,landmark,christ-the-redeemer,Christ the Redeemer,Mount Corcovado's Art Deco statue overlooking the Maracanã bowl in Rio de Janeiro.
+estadio-monumental-buenos-aires,school,university-of-buenos-aires,University of Buenos Aires,Ciudad Universitaria campus sits directly beside River Plate's Estadio Monumental.
+la-bombonera,school,university-of-buenos-aires,University of Buenos Aires,Flagship Argentine national university anchored across downtown Buenos Aires from La Boca.
+stadio-olimpico,landmark,colosseum,Colosseum,Ancient Flavian amphitheater that inspired modern stadium bowl geometry five kilometers south.
+stadio-olimpico,castle,castel-sant-angelo,Castel Sant'Angelo,Hadrian's riverside papal fortress standing along the Tiber corridor south of Foro Italico.
+stadio-olimpico,school,sapienza-university-of-rome,Sapienza University of Rome,Rome's historic university located across central Rome from the Foro Italico sports park.
+allianz-arena,school,technical-university-of-munich,Technical University of Munich,Bavarian technical university whose Garching campus lies directly north of Allianz Arena.
+allianz-arena,castle,neuschwanstein-castle,Neuschwanstein Castle,Bavaria's famous Alpine castle located southwest of Munich along the Bavarian Alps.
+stade-de-france,landmark,eiffel-tower,Eiffel Tower,Parisian wrought-iron icon rising across the Seine from Saint-Denis's Olympic stadium.
+parc-des-princes,landmark,eiffel-tower,Eiffel Tower,Eiffel Tower stands four kilometers northeast along the Seine from Paris Saint-Germain's stadium.
+parc-des-princes,school,sorbonne-university,Sorbonne University,Historic Parisian university located east of Parc des Princes in the Latin Quarter.
+estadio-da-luz,bridge,25-de-abril-bridge,25 de Abril Bridge,Lisbon's red suspension bridge spanning the Tagus south of Benfica's Estádio da Luz.
+ataturk-olympic-stadium,landmark,hagia-sophia,Hagia Sophia,Byzantine-Ottoman architectural monument in historic Istanbul east of Atatürk Olympic Stadium.
+ataturk-olympic-stadium,bridge,bosphorus-bridge,Bosphorus Bridge,Intercontinental suspension bridge spanning the Istanbul Strait east of the Olympic venue.
+tokyo-dome,school,university-of-tokyo,University of Tokyo,Hongo campus sits directly northeast of Tokyo Dome in Bunkyo Ward.
+japan-national-stadium,school,university-of-tokyo,University of Tokyo,Japan's flagship research university located across central Tokyo from Meiji Jingu Gaien.
+hanshin-koshien-stadium,bridge,akashi-kaikyo-bridge,Akashi Kaikyō Bridge,World-famous suspension bridge spanning the Akashi Strait west of Nishinomiya along Osaka Bay.
+hanshin-koshien-stadium,castle,osaka-castle,Osaka Castle,Iconic stone-walled samurai stronghold located fourteen kilometers east of Koshien Stadium.
+beijing-national-stadium,landmark,forbidden-city-palace-museum,Forbidden City (Palace Museum),Imperial palace complex aligned along Beijing's historic north-south central axis south of the Bird's Nest.
+beijing-national-stadium,school,tsinghua-university,Tsinghua University,Leading Chinese university located five kilometers west of Beijing Olympic Green.
+seoul-world-cup-stadium,school,yonsei-university,Yonsei University,Major Seoul campus situated just east of Sangam's Seoul World Cup Stadium.
+cairo-international-stadium,landmark,great-pyramid-of-giza,Great Pyramid of Giza,Ancient Giza Plateau monument standing across the Nile west of Cairo International Stadium.
+cairo-international-stadium,castle,cairo-citadel,Cairo Citadel,Saladin's medieval limestone citadel located seven kilometers southwest of Nasr City's stadium.
+yankee-stadium,bridge,george-washington-bridge,George Washington Bridge,Hudson River suspension crossing rising just northwest of Yankee Stadium in Upper Manhattan.
+yankee-stadium,bridge,brooklyn-bridge,Brooklyn Bridge,Historic East River cable bridge linking Lower Manhattan and Brooklyn south of the Bronx.
+metlife-stadium,landmark,statue-of-liberty,Statue of Liberty,New York Harbor landmark standing south of the Meadowlands stadium across Upper New York Bay.
+oracle-park,bridge,golden-gate-bridge,Golden Gate Bridge,San Francisco's Art Deco suspension bridge guarding the bay northwest of Oracle Park.
+fenway-park,school,harvard-university,Harvard University,Historic Cambridge university located directly across the Charles River from Fenway Park.
+fenway-park,school,massachusetts-institute-of-technology,Massachusetts Institute of Technology,MIT's Charles River campus sits directly across the Harvard Bridge from Kenmore Square.
+wrigley-field,school,northwestern-university,Northwestern University,Big Ten university stretching north along Lake Michigan from Chicago's Wrigleyville.
+soldier-field,school,university-of-chicago,University of Chicago,Historic Hyde Park university located along Lake Shore Drive south of Soldier Field.
+rogers-centre,school,university-of-toronto,University of Toronto,Canada's leading research university located two kilometers north of Rogers Centre in downtown Toronto.
+puskas-arena,castle,buda-castle,Buda Castle,Royal hilltop palace standing across the Danube west of Budapest's Puskás Aréna.
+luzhniki-stadium,landmark,st-basil-s-cathedral,St. Basil's Cathedral,Red Square architectural icon located five kilometers northeast along the Moskva River.
+luzhniki-stadium,castle,moscow-kremlin,Moscow Kremlin,Fortified brick citadel of central Moscow overlooking the river northeast of Luzhniki.
+cape-town-stadium,landmark,table-mountain,Table Mountain,Flat-topped sandstone massif rising dramatically behind Cape Town Stadium's Green Point bowl.
+cape-town-stadium,castle,castle-of-good-hope,Castle of Good Hope,Seventeenth-century Dutch pentagonal star fort standing three kilometers east of Green Point.
+estadio-nacional-de-lima,landmark,machu-picchu,Machu Picchu,Peru's celebrated Inca mountain citadel anchoring national heritage alongside Lima's historic stadium.
