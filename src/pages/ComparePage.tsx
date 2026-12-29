@@ -2,7 +2,15 @@ import { Link } from 'react-router-dom';
 import { FaqAccordion } from '../components/FaqAccordion';
 import { ResponsiveTable } from '../components/ResponsiveTable';
 import { StadiumComparer } from '../components/StadiumComparer';
-import { dataset, formatCost, formatNumber, roofTypesMap, sportsMap, surfacesMap } from '../data/db';
+import {
+  dataset,
+  formatCost,
+  formatNumber,
+  formatOptionalNumber,
+  roofTypesMap,
+  sportsMap,
+  surfacesMap,
+} from '../data/db';
 import { HOME_FAQS } from '../data/prose';
 
 export function ComparePage() {
@@ -22,7 +30,7 @@ export function ComparePage() {
         <p className="eyebrow">Architectural Benchmark Tool</p>
         <h1>Compare World Stadiums</h1>
         <p className="hero-lead">
-          Stack any two stadiums from the 100-venue global atlas side by side. Measure permanent seating capacity,
+          Stack any two stadiums from the {dataset.counts.stadiums}-venue global atlas side by side. Measure permanent seating capacity,
           all-time attendance peaks, opening year, roof and playing-surface engineering, and estimated construction
           scale on true-scale charts.
         </p>
@@ -42,7 +50,7 @@ export function ComparePage() {
             cells: [
               sportsMap.get(s.primary_sport_id)?.name ?? s.primary_sport_id,
               <span key="cap" className="mono">{formatNumber(s.capacity)}</span>,
-              <span key="rec" className="mono">{formatNumber(s.record_attendance)}</span>,
+              <span key="rec" className="mono">{formatOptionalNumber(s.record_attendance)}</span>,
               roofTypesMap.get(s.roof_type_id)?.name ?? s.roof_type_id,
               surfacesMap.get(s.surface_id)?.name ?? s.surface_id,
               <span key="cost" className="mono">{formatCost(s.construction_cost_usd_m)}</span>,

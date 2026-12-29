@@ -89,11 +89,11 @@ export function ContactPage() {
         <h2>Editorial Scope &amp; Nomination Criteria</h2>
         <p>
           Stadium Index focuses on large outdoor and domed sporting stadiums—spanning association football cathedrals,
-          American collegiate and NFL bowls, Test cricket ovals, historic baseball parks, international rugby grounds,
-          and Olympic athletics centerpieces. Smaller indoor basketball or hockey arenas under 25,000 seats and
-          temporary non-permanent grandstands generally fall outside the current 100-stadium scope. When nominating a
-          new venue, consider architectural distinctiveness, historic tournament milestones, regional representation, and
-          verified seating documentation.
+          American collegiate and NFL bowls, Test cricket ovals, every active Major League Baseball ballpark,
+          international rugby grounds, and Olympic athletics centerpieces. Dedicated indoor basketball or hockey arenas
+          generally fall outside the current {dataset.counts.stadiums}-stadium scope. When nominating a new venue,
+          consider architectural distinctiveness, historic tournament milestones, regional representation, and verified
+          seating documentation.
         </p>
         <h2>Media, Coordinates &amp; Cross-Link Reports</h2>
         <p>

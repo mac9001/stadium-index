@@ -64,7 +64,8 @@ function fmtNum(n) {
 }
 
 function fmtCost(m) {
-  return m >= 1000 ? `$${(m / 1000).toFixed(2)}B` : `$${Number(m).toLocaleString('en-US', { maximumFractionDigits: 0 })}M`;
+  if (m === null || m === undefined) return '—';
+  return m >= 1000 ? `$${(m / 1000).toFixed(2)}B` : `$${Number(m).toLocaleString('en-US', { maximumFractionDigits: 1 })}M`;
 }
 
 function writeRoute(routePath, title, description, extra = {}) {
@@ -137,7 +138,7 @@ const routes = [
   {
     path: '/about/',
     title: 'About Stadium Index — Methodology & Data Architecture',
-    description: 'How Stadium Index compiles its normalized 100-stadium SQLite database, true-scale Capacity Visualizer, and Crowd Egress Estimator.',
+    description: `How Stadium Index compiles its normalized ${data.counts.stadiums}-stadium SQLite database, true-scale Capacity Visualizer, and Crowd Egress Estimator.`,
   },
   {
     path: '/contact/',
@@ -225,7 +226,7 @@ for (const s of data.stadiums) {
       name: `What is the seating capacity and all-time attendance record of ${s.name}?`,
       acceptedAnswer: {
         '@type': 'Answer',
-        text: `${s.name} holds a permanent seating capacity of ${fmtNum(s.capacity)} seats (${s.capacity_tier} tier), ranking #${s.capacity_rank} among the ${data.counts.stadiums} venues in Stadium Index. Its highest verified attendance record stands at ${fmtNum(s.record_attendance)} spectators (#${s.record_rank} globally).`,
+        text: `${s.name} holds a permanent seating capacity of ${fmtNum(s.capacity)} seats (${s.capacity_tier} tier), ranking #${s.capacity_rank} among the ${data.counts.stadiums} venues in Stadium Index.${s.record_attendance !== null ? ` Its highest verified attendance record stands at ${fmtNum(s.record_attendance)} spectators (#${s.record_rank} globally).` : ' An audited all-event single-crowd attendance record is not separately published across primary venue references.'}`,
       },
     },
     {
@@ -241,7 +242,7 @@ for (const s of data.stadiums) {
       name: `When did ${s.name} open and how much did it cost?`,
       acceptedAnswer: {
         '@type': 'Answer',
-        text: `${s.name} opened in ${s.opened_year}${s.renovated_year ? ` and underwent a major redevelopment completed in ${s.renovated_year}` : ''}, placing it in the ${era?.name ?? s.era_id} architectural era (#${s.age_rank} oldest in this atlas). Its benchmark construction or major redevelopment investment totals roughly ${fmtCost(s.construction_cost_usd_m)} (#${s.cost_rank} overall).`,
+        text: `${s.name} opened in ${s.opened_year}${s.renovated_year ? ` and underwent a major redevelopment completed in ${s.renovated_year}` : ''}, placing it in the ${era?.name ?? s.era_id} architectural era (#${s.age_rank} oldest in this atlas).${s.construction_cost_usd_m !== null ? ` Its benchmark construction or major redevelopment investment totals roughly ${fmtCost(s.construction_cost_usd_m)} (#${s.cost_rank} overall).` : ' Public references report differing project cost figures depending on municipal infrastructure and financing scope.'}`,
       },
     },
     {

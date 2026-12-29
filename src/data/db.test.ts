@@ -120,20 +120,59 @@ const REQUIRED_FLAGSHIPS = [
   'estadio-monumental-u',
 ];
 
+const CURRENT_MLB_BALLPARKS = [
+  'dodger-stadium',
+  'chase-field',
+  't-mobile-park',
+  'coors-field',
+  'yankee-stadium',
+  'angel-stadium',
+  'busch-stadium',
+  'citizens-bank-park',
+  'oriole-park-at-camden-yards',
+  'great-american-ball-park',
+  'citi-field',
+  'oracle-park',
+  'american-family-field',
+  'wrigley-field',
+  'rogers-centre',
+  'nationals-park',
+  'daikin-park',
+  'truist-park',
+  'comerica-park',
+  'rate-field',
+  'globe-life-field',
+  'petco-park',
+  'pnc-park',
+  'target-field',
+  'kauffman-stadium',
+  'fenway-park',
+  'loandepot-park',
+  'progressive-field',
+  'tropicana-field',
+  'sutter-health-park',
+];
+
 describe('Stadium Index normalized dataset', () => {
-  it('contains exactly 100 unique stadiums ranked 1..100', () => {
-    expect(dataset.stadiums).toHaveLength(100);
-    expect(dataset.counts.stadiums).toBe(100);
+  it('contains all 124 unique stadiums ranked contiguously 1..N by capacity', () => {
+    expect(dataset.stadiums).toHaveLength(124);
+    expect(dataset.counts.stadiums).toBe(dataset.stadiums.length);
     const ids = new Set(dataset.stadiums.map((s) => s.id));
-    expect(ids.size).toBe(100);
+    expect(ids.size).toBe(dataset.stadiums.length);
     const ranks = dataset.stadiums.map((s) => s.rank).sort((a, b) => a - b);
-    expect(ranks).toEqual(Array.from({ length: 100 }, (_, i) => i + 1));
+    expect(ranks).toEqual(Array.from({ length: dataset.stadiums.length }, (_, i) => i + 1));
   });
 
-  it('includes all 100 required iconic world stadiums', () => {
+  it('includes all 100 original flagship world stadiums and all 30 current MLB home ballparks', () => {
     expect(REQUIRED_FLAGSHIPS).toHaveLength(100);
     for (const id of REQUIRED_FLAGSHIPS) {
       expect(stadiumsMap.has(id), `Missing required stadium: ${id}`).toBe(true);
+    }
+    expect(CURRENT_MLB_BALLPARKS).toHaveLength(30);
+    for (const id of CURRENT_MLB_BALLPARKS) {
+      const park = stadiumsMap.get(id);
+      expect(park, `Missing current MLB ballpark: ${id}`).toBeDefined();
+      expect(park?.primary_sport_id).toBe('baseball');
     }
   });
 
@@ -162,14 +201,24 @@ describe('Stadium Index normalized dataset', () => {
       expect(surfacesMap.has(s.surface_id), `${s.id} invalid surface_id`).toBe(true);
       expect(erasMap.has(s.era_id), `${s.id} invalid era_id`).toBe(true);
 
-      expect(s.capacity).toBeGreaterThanOrEqual(20000);
-      expect(s.record_attendance).toBeGreaterThanOrEqual(s.capacity);
+      expect(s.capacity).toBeGreaterThanOrEqual(10000);
+      if (s.record_attendance !== null) {
+        expect(s.record_attendance).toBeGreaterThanOrEqual(s.capacity);
+        expect(s.record_rank).not.toBeNull();
+      } else {
+        expect(s.record_rank).toBeNull();
+      }
       expect(s.opened_year).toBeGreaterThanOrEqual(1800);
       expect(s.opened_year).toBeLessThanOrEqual(2026);
       if (s.renovated_year !== null) {
         expect(s.renovated_year).toBeGreaterThanOrEqual(s.opened_year);
       }
-      expect(s.construction_cost_usd_m).toBeGreaterThan(0);
+      if (s.construction_cost_usd_m !== null) {
+        expect(s.construction_cost_usd_m).toBeGreaterThan(0);
+        expect(s.cost_rank).not.toBeNull();
+      } else {
+        expect(s.cost_rank).toBeNull();
+      }
       expect(s.lat).toBeGreaterThanOrEqual(-90);
       expect(s.lat).toBeLessThanOrEqual(90);
       expect(s.lon).toBeGreaterThanOrEqual(-180);
@@ -189,7 +238,7 @@ describe('Stadium Index normalized dataset', () => {
 
       expect(s.capacity_tier).toBe(getCapacityTier(s.capacity));
       expect(s.capacity_rank).toBeGreaterThanOrEqual(1);
-      expect(s.capacity_rank).toBeLessThanOrEqual(100);
+      expect(s.capacity_rank).toBeLessThanOrEqual(dataset.counts.stadiums);
       expect(s.wikipedia_slug.length).toBeGreaterThan(0);
     }
   });
@@ -221,6 +270,8 @@ describe('Stadium Index normalized dataset', () => {
     expect(formatCapacity(90000)).toBe('90,000 seats');
     expect(formatCost(1500)).toBe('$1.50B');
     expect(formatCost(420)).toBe('$420M');
+    expect(formatCost(46.5)).toBe('$46.5M');
+    expect(formatCost(null)).toBe('—');
     expect(formatYearSpan(1957, 2026)).toBe('1957 (renovated 2026)');
     expect(formatYearSpan(2020, null)).toBe('2020');
     expect(formatCoords(51.556, -0.2795)).toBe('51.556° N, 0.280° W');

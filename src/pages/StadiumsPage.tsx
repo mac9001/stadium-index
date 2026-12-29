@@ -46,10 +46,20 @@ export function StadiumsPage() {
 
     return list.sort((a, b) => {
       if (sortBy === 'capacity') return b.capacity - a.capacity || a.rank - b.rank;
-      if (sortBy === 'record') return b.record_attendance - a.record_attendance || a.rank - b.rank;
+      if (sortBy === 'record') {
+        if (a.record_attendance === null && b.record_attendance === null) return a.rank - b.rank;
+        if (a.record_attendance === null) return 1;
+        if (b.record_attendance === null) return -1;
+        return b.record_attendance - a.record_attendance || a.rank - b.rank;
+      }
       if (sortBy === 'oldest') return a.opened_year - b.opened_year || a.rank - b.rank;
       if (sortBy === 'newest') return b.opened_year - a.opened_year || a.rank - b.rank;
-      if (sortBy === 'cost') return b.construction_cost_usd_m - a.construction_cost_usd_m || a.rank - b.rank;
+      if (sortBy === 'cost') {
+        if (a.construction_cost_usd_m === null && b.construction_cost_usd_m === null) return a.rank - b.rank;
+        if (a.construction_cost_usd_m === null) return 1;
+        if (b.construction_cost_usd_m === null) return -1;
+        return b.construction_cost_usd_m - a.construction_cost_usd_m || a.rank - b.rank;
+      }
       if (sortBy === 'name') return a.name.localeCompare(b.name);
       return a.rank - b.rank;
     });
@@ -61,7 +71,7 @@ export function StadiumsPage() {
         <p className="eyebrow">Complete Directory &middot; {dataset.counts.stadiums} Venues</p>
         <h1>All World Stadiums</h1>
         <p className="hero-lead">
-          Filter all 100 profiled football cathedrals, 100,000+ college bowls, cricket ovals, historic ballparks, rugby
+          Filter all {dataset.counts.stadiums} profiled football cathedrals, 100,000+ college bowls, cricket ovals, historic ballparks, rugby
           fortresses, and retractable-roof arenas by region, sport, roof enclosure, turf surface, or opening era—then
           toggle seamlessly between visual cards and a sortable responsive comparison table.
         </p>
