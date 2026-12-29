@@ -106,8 +106,8 @@ CREATE TABLE stadiums (
   roof_type_id TEXT NOT NULL REFERENCES roof_types(id),
   surface_id TEXT NOT NULL REFERENCES surfaces(id),
   era_id TEXT NOT NULL REFERENCES eras(id),
-  capacity INTEGER NOT NULL CHECK (capacity >= 20000 AND capacity <= 200000),
-  record_attendance INTEGER NOT NULL CHECK (record_attendance >= capacity),
+  capacity INTEGER NOT NULL CHECK (capacity >= 10000 AND capacity <= 200000),
+  record_attendance INTEGER CHECK (record_attendance IS NULL OR record_attendance >= capacity),
   opened_year INTEGER NOT NULL CHECK (opened_year BETWEEN 1800 AND 2026),
   renovated_year INTEGER CHECK (renovated_year IS NULL OR renovated_year >= opened_year),
   construction_cost_usd_m REAL NOT NULL CHECK (construction_cost_usd_m > 0),
@@ -180,7 +180,10 @@ for (const s of stadiumRows) {
 const byCapacity = [...stadiumRows].sort((a, b) => b.capacity - a.capacity || a.rank - b.rank);
 const capacityRank = new Map(byCapacity.map((s, i) => [s.id, i + 1]));
 
-const byRecord = [...stadiumRows].sort((a, b) => b.record_attendance - a.record_attendance || a.rank - b.rank);
+// Venues without a confirmed record crowd (record_attendance is NULL) are left unranked on that metric.
+const byRecord = stadiumRows
+  .filter((s) => s.record_attendance !== null)
+  .sort((a, b) => b.record_attendance - a.record_attendance || a.rank - b.rank);
 const recordRank = new Map(byRecord.map((s, i) => [s.id, i + 1]));
 
 const byAge = [...stadiumRows].sort((a, b) => a.opened_year - b.opened_year || a.rank - b.rank);
@@ -209,7 +212,7 @@ const stadiums = stadiumRows.map((s) => {
     region_name: region?.name ?? s.region_id,
     capacity_tier: getCapacityTier(s.capacity),
     capacity_rank: capacityRank.get(s.id),
-    record_rank: recordRank.get(s.id),
+    record_rank: recordRank.get(s.id) ?? null,
     age_rank: ageRank.get(s.id),
     cost_rank: costRank.get(s.id),
     crosslinks,
@@ -232,8 +235,14 @@ checkUsed(surfaces, 'surface_id', 'surfaces');
 checkUsed(eras, 'era_id', 'eras');
 checkUsed(countries, 'country_id', 'countries');
 
-if (stadiums.length !== 100) {
-  throw new Error(`Expected exactly 100 stadiums, found ${stadiums.length}`);
+// The atlas is the 100 original flagships plus the 24 MLB home parks that were missing (30 current MLB parks in total).
+const EXPECTED_STADIUMS = 124;
+if (stadiums.length !== EXPECTED_STADIUMS) {
+  throw new Error(`Expected exactly ${EXPECTED_STADIUMS} stadiums, found ${stadiums.length}`);
+}
+const ranks = stadiums.map((s) => s.rank).sort((a, b) => a - b);
+if (!ranks.every((r, i) => r === i + 1)) {
+  throw new Error('stadiums.csv rank must run 1..N without gaps (capacity order, ties keep seed order)');
 }
 
 const dataset = {

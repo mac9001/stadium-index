@@ -120,14 +120,66 @@ const REQUIRED_FLAGSHIPS = [
   'estadio-monumental-u',
 ];
 
+// All 30 current MLB home parks (2026 season). The Athletics play at Sutter Health Park and the Rays are back at Tropicana Field.
+const MLB_PARKS = [
+  'american-family-field',
+  'angel-stadium',
+  'busch-stadium',
+  'chase-field',
+  'citi-field',
+  'citizens-bank-park',
+  'comerica-park',
+  'coors-field',
+  'daikin-park',
+  'dodger-stadium',
+  'fenway-park',
+  'globe-life-field',
+  'great-american-ball-park',
+  'kauffman-stadium',
+  'loandepot-park',
+  'nationals-park',
+  'oracle-park',
+  'oriole-park-at-camden-yards',
+  'petco-park',
+  'pnc-park',
+  'progressive-field',
+  'rate-field',
+  'rogers-centre',
+  'sutter-health-park',
+  't-mobile-park',
+  'target-field',
+  'tropicana-field',
+  'truist-park',
+  'wrigley-field',
+  'yankee-stadium',
+];
+
+const EXPECTED_COUNT = REQUIRED_FLAGSHIPS.length + MLB_PARKS.filter((id) => !REQUIRED_FLAGSHIPS.includes(id)).length;
+
 describe('Stadium Index normalized dataset', () => {
-  it('contains exactly 100 unique stadiums ranked 1..100', () => {
-    expect(dataset.stadiums).toHaveLength(100);
-    expect(dataset.counts.stadiums).toBe(100);
+  it('contains the 100 flagships plus every MLB park as unique stadiums ranked 1..N', () => {
+    expect(EXPECTED_COUNT).toBe(124);
+    expect(dataset.stadiums).toHaveLength(EXPECTED_COUNT);
+    expect(dataset.counts.stadiums).toBe(EXPECTED_COUNT);
     const ids = new Set(dataset.stadiums.map((s) => s.id));
-    expect(ids.size).toBe(100);
+    expect(ids.size).toBe(EXPECTED_COUNT);
     const ranks = dataset.stadiums.map((s) => s.rank).sort((a, b) => a - b);
-    expect(ranks).toEqual(Array.from({ length: 100 }, (_, i) => i + 1));
+    expect(ranks).toEqual(Array.from({ length: EXPECTED_COUNT }, (_, i) => i + 1));
+  });
+
+  it('keeps rank in capacity order (ties keep seed order)', () => {
+    const byRank = [...dataset.stadiums].sort((a, b) => a.rank - b.rank);
+    for (let i = 1; i < byRank.length; i++) {
+      expect(byRank[i - 1].capacity, `${byRank[i - 1].id} vs ${byRank[i].id}`).toBeGreaterThanOrEqual(byRank[i].capacity);
+    }
+  });
+
+  it('profiles all 30 current MLB home parks', () => {
+    expect(MLB_PARKS).toHaveLength(30);
+    expect(new Set(MLB_PARKS).size).toBe(30);
+    for (const id of MLB_PARKS) {
+      expect(stadiumsMap.has(id), `Missing MLB park: ${id}`).toBe(true);
+    }
   });
 
   it('includes all 100 required iconic world stadiums', () => {
@@ -162,8 +214,13 @@ describe('Stadium Index normalized dataset', () => {
       expect(surfacesMap.has(s.surface_id), `${s.id} invalid surface_id`).toBe(true);
       expect(erasMap.has(s.era_id), `${s.id} invalid era_id`).toBe(true);
 
-      expect(s.capacity).toBeGreaterThanOrEqual(20000);
-      expect(s.record_attendance).toBeGreaterThanOrEqual(s.capacity);
+      expect(s.capacity).toBeGreaterThanOrEqual(10000);
+      if (s.record_attendance !== null) {
+        expect(s.record_attendance).toBeGreaterThanOrEqual(s.capacity);
+        expect(s.record_rank).not.toBeNull();
+      } else {
+        expect(s.record_rank).toBeNull();
+      }
       expect(s.opened_year).toBeGreaterThanOrEqual(1800);
       expect(s.opened_year).toBeLessThanOrEqual(2026);
       if (s.renovated_year !== null) {
@@ -189,7 +246,7 @@ describe('Stadium Index normalized dataset', () => {
 
       expect(s.capacity_tier).toBe(getCapacityTier(s.capacity));
       expect(s.capacity_rank).toBeGreaterThanOrEqual(1);
-      expect(s.capacity_rank).toBeLessThanOrEqual(100);
+      expect(s.capacity_rank).toBeLessThanOrEqual(dataset.counts.stadiums);
       expect(s.wikipedia_slug.length).toBeGreaterThan(0);
     }
   });

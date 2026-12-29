@@ -9,6 +9,7 @@ import {
   formatCoords,
   formatCost,
   formatNumber,
+  formatRecord,
   formatYearSpan,
   getCapacityTierSlug,
   getCrosslinkSiteLabel,
@@ -130,7 +131,7 @@ export function StadiumDetailPage() {
             </div>
             <div>
               <dt>Record Attendance</dt>
-              <dd className="mono gold-text">{formatNumber(stadium.record_attendance)}</dd>
+              <dd className="mono gold-text">{formatRecord(stadium.record_attendance)}</dd>
             </div>
             <div>
               <dt>Opened / Renovated</dt>
@@ -169,8 +170,8 @@ export function StadiumDetailPage() {
         </Link>
         <Link to="/lists/record-attendance/" className="standing-tile">
           <span>Record Crowd Rank</span>
-          <strong>#{standings.recordRank}</strong>
-          <small>{formatNumber(stadium.record_attendance)} peak</small>
+          <strong>{standings.recordRank === null ? 'n/a' : `#${standings.recordRank}`}</strong>
+          <small>{stadium.record_attendance === null ? 'not confirmed' : `${formatRecord(stadium.record_attendance)} peak`}</small>
         </Link>
         <Link to="/lists/oldest-historic/" className="standing-tile">
           <span>Heritage Rank</span>
@@ -251,7 +252,7 @@ export function StadiumDetailPage() {
               cells: [
                 <Link key="country" to={`/countries/${p.country_id}/`}>{p.country_name}</Link>,
                 <span key="cap" className="mono">{formatNumber(p.capacity)}</span>,
-                <span key="rec" className="mono">{formatNumber(p.record_attendance)}</span>,
+                <span key="rec" className="mono">{formatRecord(p.record_attendance)}</span>,
                 roofTypesMap.get(p.roof_type_id)?.name ?? p.roof_type_id,
                 surfacesMap.get(p.surface_id)?.name ?? p.surface_id,
                 <span key="yr" className="mono">{p.opened_year}</span>,

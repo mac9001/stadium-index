@@ -5,6 +5,7 @@ import {
   erasMap,
   formatCost,
   formatNumber,
+  formatRecord,
   formatYearSpan,
   getCapacityTierSlug,
   roofTypesMap,
@@ -30,7 +31,9 @@ export function StadiumComparer({
   const right = stadiumsMap.get(rightId) ?? dataset.stadiums[1];
 
   const sorted = [...dataset.stadiums].sort((a, b) => a.name.localeCompare(b.name));
-  const maxCrowd = Math.max(left.capacity, right.capacity, left.record_attendance, right.record_attendance, 50000);
+  const leftRecord = left.record_attendance ?? 0;
+  const rightRecord = right.record_attendance ?? 0;
+  const maxCrowd = Math.max(left.capacity, right.capacity, leftRecord, rightRecord, 50000);
   const maxCost = Math.max(left.construction_cost_usd_m, right.construction_cost_usd_m, 100);
 
   const presets = [
@@ -55,11 +58,11 @@ export function StadiumComparer({
     {
       key: 'record',
       label: 'Record Attendance',
-      lLabel: formatNumber(left.record_attendance),
-      rLabel: formatNumber(right.record_attendance),
-      lVal: left.record_attendance,
-      rVal: right.record_attendance,
-      max: Math.max(left.record_attendance, right.record_attendance, 1),
+      lLabel: formatRecord(left.record_attendance),
+      rLabel: formatRecord(right.record_attendance),
+      lVal: leftRecord,
+      rVal: rightRecord,
+      max: Math.max(leftRecord, rightRecord, 1),
     },
     {
       key: 'cost',
@@ -148,7 +151,7 @@ export function StadiumComparer({
           <p className="cmp-big-score mono">{formatNumber(left.capacity)}</p>
           <dl className="cmp-specs">
             <div><dt>Sport</dt><dd>{sportsMap.get(left.primary_sport_id)?.name}</dd></div>
-            <div><dt>Record Crowd</dt><dd className="mono">{formatNumber(left.record_attendance)}</dd></div>
+            <div><dt>Record Crowd</dt><dd className="mono">{formatRecord(left.record_attendance)}</dd></div>
             <div><dt>Opened</dt><dd>{formatYearSpan(left.opened_year, left.renovated_year)}</dd></div>
             <div><dt>Era</dt><dd>{erasMap.get(left.era_id)?.name}</dd></div>
             <div><dt>Roof</dt><dd>{roofTypesMap.get(left.roof_type_id)?.name}</dd></div>
@@ -172,7 +175,7 @@ export function StadiumComparer({
           <p className="cmp-big-score mono gold-text">{formatNumber(right.capacity)}</p>
           <dl className="cmp-specs">
             <div><dt>Sport</dt><dd>{sportsMap.get(right.primary_sport_id)?.name}</dd></div>
-            <div><dt>Record Crowd</dt><dd className="mono">{formatNumber(right.record_attendance)}</dd></div>
+            <div><dt>Record Crowd</dt><dd className="mono">{formatRecord(right.record_attendance)}</dd></div>
             <div><dt>Opened</dt><dd>{formatYearSpan(right.opened_year, right.renovated_year)}</dd></div>
             <div><dt>Era</dt><dd>{erasMap.get(right.era_id)?.name}</dd></div>
             <div><dt>Roof</dt><dd>{roofTypesMap.get(right.roof_type_id)?.name}</dd></div>
@@ -221,21 +224,21 @@ export function StadiumComparer({
 
           {(() => {
             const hLC = Math.max(10, (left.capacity / maxCrowd) * 160);
-            const hLR = Math.max(10, (left.record_attendance / maxCrowd) * 160);
+            const hLR = Math.max(10, (leftRecord / maxCrowd) * 160);
             const hRC = Math.max(10, (right.capacity / maxCrowd) * 160);
-            const hRR = Math.max(10, (right.record_attendance / maxCrowd) * 160);
+            const hRR = Math.max(10, (rightRecord / maxCrowd) * 160);
             return (
               <>
                 <rect x="128" y={186 - hLC} width="72" height={hLC} rx="4" fill="#10b981" stroke="#34d399" strokeWidth="1.4" />
                 <text x="164" y={178 - hLC} textAnchor="middle" className="cmp-val">{Math.round(left.capacity / 1000)}k</text>
                 <rect x="210" y={186 - hLR} width="72" height={hLR} rx="4" fill="rgba(16,185,129,0.3)" stroke="#34d399" strokeWidth="1.2" strokeDasharray="3 2" />
-                <text x="246" y={178 - hLR} textAnchor="middle" className="cmp-val">{Math.round(left.record_attendance / 1000)}k</text>
+                <text x="246" y={178 - hLR} textAnchor="middle" className="cmp-val">{Math.round(leftRecord / 1000)}k</text>
                 <text x="205" y="208" textAnchor="middle" className="cmp-label">{left.name.slice(0, 24)} (Seats / Record)</text>
 
                 <rect x="394" y={186 - hRC} width="72" height={hRC} rx="4" fill="#d97706" stroke="#fbbf24" strokeWidth="1.4" />
                 <text x="430" y={178 - hRC} textAnchor="middle" className="cmp-val">{Math.round(right.capacity / 1000)}k</text>
                 <rect x="476" y={186 - hRR} width="72" height={hRR} rx="4" fill="rgba(245,158,11,0.28)" stroke="#fbbf24" strokeWidth="1.2" strokeDasharray="3 2" />
-                <text x="512" y={178 - hRR} textAnchor="middle" className="cmp-val">{Math.round(right.record_attendance / 1000)}k</text>
+                <text x="512" y={178 - hRR} textAnchor="middle" className="cmp-val">{Math.round(rightRecord / 1000)}k</text>
                 <text x="471" y="208" textAnchor="middle" className="cmp-label">{right.name.slice(0, 24)} (Seats / Record)</text>
               </>
             );

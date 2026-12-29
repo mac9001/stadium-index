@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { FaqAccordion } from '../components/FaqAccordion';
 import { StadiumCard } from '../components/StadiumCard';
 import { StadiumMap } from '../components/StadiumMap';
-import { dataset, formatNumber, getGlobalAverages, LIST_DEFS } from '../data/db';
+import { dataset, formatNumber, formatRecord, getGlobalAverages, LIST_DEFS } from '../data/db';
 import { HOME_FAQS } from '../data/prose';
 
 export function HomePage() {
@@ -12,23 +12,24 @@ export function HomePage() {
     .sort((a, b) => b.capacity - a.capacity || a.rank - b.rank)
     .slice(0, 5);
   const recordCrowds = [...dataset.stadiums]
-    .sort((a, b) => b.record_attendance - a.record_attendance || a.rank - b.rank)
+    .filter((s) => s.record_attendance !== null)
+    .sort((a, b) => (b.record_attendance ?? 0) - (a.record_attendance ?? 0) || a.rank - b.rank)
     .slice(0, 5);
 
   return (
     <div className="container page-flow">
       <section className="hero-card">
-        <p className="eyebrow">Global Sports Architecture Atlas &middot; 100 Venues</p>
+        <p className="eyebrow">Global Sports Architecture Atlas &middot; {dataset.counts.stadiums} Venues</p>
         <h1>Stadium Index</h1>
         <p className="hero-lead">
-          Explore 100 iconic world stadiums across {dataset.counts.countries} countries and seven geographic regions—from
+          Explore {dataset.counts.stadiums} iconic world stadiums across {dataset.counts.countries} countries and seven geographic regions—from
           India’s 132,000-seat cricket coliseum and 100,000+ collegiate football bowls to Europe’s floodlit football
           cathedrals and multibillion-dollar retractable domes. Every dossier pairs Natural Earth vector maps with a
           true-scale Capacity Visualizer and interactive Crowd Egress Estimator.
         </p>
         <div className="hero-actions">
           <Link to="/stadiums/" className="btn-primary">
-            Browse All 100 Stadiums
+            Browse All {dataset.counts.stadiums} Stadiums
           </Link>
           <Link to="/lists/" className="btn-secondary">
             Explore Top 10 Lists
@@ -112,7 +113,7 @@ export function HomePage() {
             {recordCrowds.map((s) => (
               <li key={s.id}>
                 <Link to={`/stadiums/${s.id}/`}>{s.name}</Link>
-                <span className="mono gold-text">{formatNumber(s.record_attendance)}</span>
+                <span className="mono gold-text">{formatRecord(s.record_attendance)}</span>
               </li>
             ))}
           </ol>
@@ -227,7 +228,7 @@ export function HomePage() {
         </p>
         <p>
           Stadium Index compiles this global architectural record inside a single normalized SQLite database covering
-          100 landmark stadiums across {dataset.counts.countries} nations—representing over{' '}
+          {dataset.counts.stadiums} landmark stadiums across {dataset.counts.countries} nations—representing over{' '}
           {formatNumber(dataset.counts.totalSeats)} permanent seats. Each profile pairs exact coordinates, permanent
           seating capacity, all-time record crowd, opening and renovation milestones, roof and turf taxonomy, and an
           interactive Capacity Visualizer with live Crowd Fill &amp; Egress simulation.

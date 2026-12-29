@@ -264,9 +264,11 @@ export function CapacityVisualizer({ stadium }: Props) {
           <div>
             <dt>Record Peak Headroom</dt>
             <dd>
-              {stadium.record_attendance > liveCrowd
-                ? `+${formatNumber(stadium.record_attendance - liveCrowd)}`
-                : 'At Record'}
+              {stadium.record_attendance === null
+                ? 'Record not confirmed'
+                : stadium.record_attendance > liveCrowd
+                  ? `+${formatNumber(stadium.record_attendance - liveCrowd)}`
+                  : 'At Record'}
             </dd>
           </div>
         </dl>

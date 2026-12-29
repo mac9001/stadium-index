@@ -6,6 +6,7 @@ import {
   formatCapacity,
   formatCost,
   formatNumber,
+  formatRecord,
   formatYearSpan,
   getCapacityTierSummary,
   getEquivalentTownLabel,
@@ -158,7 +159,10 @@ export function buildGroupStats(items: Stadium[]) {
     (s) => s.roof_type_id === 'retractable-roof' || s.roof_type_id === 'fixed-dome'
   ).length;
   const largest = [...items].sort((a, b) => b.capacity - a.capacity || a.rank - b.rank)[0] ?? null;
-  const recordHolder = [...items].sort((a, b) => b.record_attendance - a.record_attendance || a.rank - b.rank)[0] ?? null;
+  const recordHolder =
+    [...items]
+      .filter((s) => s.record_attendance !== null)
+      .sort((a, b) => (b.record_attendance ?? 0) - (a.record_attendance ?? 0) || a.rank - b.rank)[0] ?? null;
   const oldest = [...items].sort((a, b) => a.opened_year - b.opened_year || a.rank - b.rank)[0] ?? null;
   const costliest = [...items].sort((a, b) => b.construction_cost_usd_m - a.construction_cost_usd_m)[0] ?? null;
 
@@ -185,7 +189,11 @@ export function buildStadiumFaqs(stadium: Stadium): Array<{ q: string; a: string
   return [
     {
       q: `What is the seating capacity and all-time attendance record of ${stadium.name}?`,
-      a: `${stadium.name} holds a permanent seating capacity of ${formatCapacity(stadium.capacity)} (${stadium.capacity_tier} tier), ranking #${stadium.capacity_rank} among the ${dataset.counts.stadiums} venues in Stadium Index. Its highest verified attendance record stands at ${formatNumber(stadium.record_attendance)} spectators (#${stadium.record_rank} globally).`,
+      a: `${stadium.name} holds a permanent seating capacity of ${formatCapacity(stadium.capacity)} (${stadium.capacity_tier} tier), ranking #${stadium.capacity_rank} among the ${dataset.counts.stadiums} venues in Stadium Index. ${
+        stadium.record_attendance === null
+          ? 'A reliable record attendance figure could not be confirmed for this venue, so it is left unranked on that metric.'
+          : `Its highest verified attendance record stands at ${formatNumber(stadium.record_attendance)} spectators (#${stadium.record_rank} globally).`
+      }`,
     },
     {
       q: `Where is ${stadium.name} located and who plays there?`,
@@ -218,21 +226,24 @@ export function buildStadiumEditorial(stadium: Stadium) {
   const surface = surfacesMap.get(stadium.surface_id);
   const era = erasMap.get(stadium.era_id);
 
+  const stadiumCount = dataset.counts.stadiums;
   const delta = stadium.capacity - globalAvg.capacity;
   const capacityComparison =
     delta > 3000
-      ? `${formatNumber(delta)} seats above the 100-stadium global average of ${formatNumber(globalAvg.capacity)}`
+      ? `${formatNumber(delta)} seats above the ${stadiumCount}-stadium global average of ${formatNumber(globalAvg.capacity)}`
       : delta < -3000
-        ? `${formatNumber(Math.abs(delta))} seats below the 100-stadium global average of ${formatNumber(globalAvg.capacity)}`
-        : `closely aligned with the 100-stadium global average of ${formatNumber(globalAvg.capacity)}`;
+        ? `${formatNumber(Math.abs(delta))} seats below the ${stadiumCount}-stadium global average of ${formatNumber(globalAvg.capacity)}`
+        : `closely aligned with the ${stadiumCount}-stadium global average of ${formatNumber(globalAvg.capacity)}`;
 
-  const recordMargin = stadium.record_attendance - stadium.capacity;
+  const recordMargin = stadium.record_attendance === null ? 0 : stadium.record_attendance - stadium.capacity;
   const recordNote =
-    recordMargin > 0
+    stadium.record_attendance === null
+      ? 'No reliable all-time attendance figure could be confirmed for this venue.'
+      : recordMargin > 0
       ? `Its all-time attendance mark of ${formatNumber(stadium.record_attendance)} exceeded modern seated capacity by ${formatNumber(recordMargin)} spectators—reflecting historic standing terraces, temporary tournament seating, or special concert configurations.`
       : `Its verified attendance high of ${formatNumber(stadium.record_attendance)} matches its strict modern all-seater sellout configuration.`;
 
-  const scaleAnalysis = `${stadium.name} seats ${formatNumber(stadium.capacity)} spectators (${stadium.capacity_tier} tier), placing it ${capacityComparison}. ${getCapacityTierSummary(stadium.capacity_tier)} ${recordNote} Opened in ${formatYearSpan(stadium.opened_year, stadium.renovated_year)} with a benchmark build or major modernization figure of ${formatCost(stadium.construction_cost_usd_m)}, it ranks #${stadium.capacity_rank} in capacity, #${stadium.record_rank} in record attendance, #${stadium.age_rank} in age, and #${stadium.cost_rank} in investment scale across Stadium Index.`;
+  const scaleAnalysis = `${stadium.name} seats ${formatNumber(stadium.capacity)} spectators (${stadium.capacity_tier} tier), placing it ${capacityComparison}. ${getCapacityTierSummary(stadium.capacity_tier)} ${recordNote} Opened in ${formatYearSpan(stadium.opened_year, stadium.renovated_year)} with a benchmark build or major modernization figure of ${formatCost(stadium.construction_cost_usd_m)}, it ranks #${stadium.capacity_rank} in capacity, ${stadium.record_rank === null ? '' : `#${stadium.record_rank} in record attendance, `}#${stadium.age_rank} in age, and #${stadium.cost_rank} in investment scale across Stadium Index.`;
 
   return {
     scaleAnalysis,
@@ -274,14 +285,14 @@ export function buildGroupFaqs(
     },
     {
       q: `What is the average seating capacity for ${name} stadiums?`,
-      a: `Venues in this collection average ${formatNumber(stats.avgCapacity)} seats—${deltaText} the 100-stadium global average of ${formatNumber(globalAvg.capacity)} seats—with an average benchmark build or modernization investment of ${formatCost(stats.avgCostUsdM)}.`,
+      a: `Venues in this collection average ${formatNumber(stats.avgCapacity)} seats—${deltaText} the ${dataset.counts.stadiums}-stadium global average of ${formatNumber(globalAvg.capacity)} seats—with an average benchmark build or modernization investment of ${formatCost(stats.avgCostUsdM)}.`,
     },
   ];
 
   if (stats.largest && stats.recordHolder) {
     faqs.push({
       q: `Which ${kind === 'country' ? `stadium in ${name}` : `${name} venue`} has the largest capacity and biggest single crowd?`,
-      a: `${stats.largest.name} (${stats.largest.city}) leads permanent capacity at ${formatCapacity(stats.largest.capacity)}, while ${stats.recordHolder.name} holds the group’s all-time attendance record at ${formatNumber(stats.recordHolder.record_attendance)} spectators.`,
+      a: `${stats.largest.name} (${stats.largest.city}) leads permanent capacity at ${formatCapacity(stats.largest.capacity)}, while ${stats.recordHolder.name} holds the group’s all-time attendance record at ${formatRecord(stats.recordHolder.record_attendance)} spectators.`,
     });
   }
 
@@ -347,7 +358,7 @@ export function buildGroupEditorial(
 
   if (stats.largest && stats.oldest && stats.recordHolder) {
     paragraphs.push(
-      `Quantitative snapshot for ${name}: ${stats.largest.name} leads permanent seating capacity at ${formatCapacity(stats.largest.capacity)}, ${stats.recordHolder.name} claims the single-event crowd record at ${formatNumber(stats.recordHolder.record_attendance)}, and ${stats.oldest.name} anchors the collection’s earliest heritage from ${stats.oldest.opened_year}. ${stats.enclosedCount} of ${stats.count} profiled venue${stats.count === 1 ? ' features' : 's feature'} a retractable roof or permanent dome.`
+      `Quantitative snapshot for ${name}: ${stats.largest.name} leads permanent seating capacity at ${formatCapacity(stats.largest.capacity)}, ${stats.recordHolder.name} claims the single-event crowd record at ${formatRecord(stats.recordHolder.record_attendance)}, and ${stats.oldest.name} anchors the collection’s earliest heritage from ${stats.oldest.opened_year}. ${stats.enclosedCount} of ${stats.count} profiled venue${stats.count === 1 ? ' features' : 's feature'} a retractable roof or permanent dome.`
     );
   }
 

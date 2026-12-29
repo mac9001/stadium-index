@@ -91,7 +91,8 @@ export function ContactPage() {
           Stadium Index focuses on large outdoor and domed sporting stadiums—spanning association football cathedrals,
           American collegiate and NFL bowls, Test cricket ovals, historic baseball parks, international rugby grounds,
           and Olympic athletics centerpieces. Smaller indoor basketball or hockey arenas under 25,000 seats and
-          temporary non-permanent grandstands generally fall outside the current 100-stadium scope. When nominating a
+          temporary non-permanent grandstands generally fall outside the current {dataset.counts.stadiums}-stadium scope. The one
+          exception is baseball: every current Major League Baseball home park is profiled, including its smallest ballparks. When nominating a
           new venue, consider architectural distinctiveness, historic tournament milestones, regional representation, and
           verified seating documentation.
         </p>

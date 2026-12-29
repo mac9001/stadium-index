@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link, NavLink } from 'react-router-dom';
+import { dataset } from '../data/db';
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
@@ -32,7 +33,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <footer className="site-footer">
         <div className="container footer-inner">
           <p className="muted">
-            Stadium Index &middot; Open-data global atlas of 100 iconic world stadiums &middot; Part of the{' '}
+            Stadium Index &middot; Open-data global atlas of {dataset.counts.stadiums} iconic world stadiums &middot; Part of the{' '}
             <a href="https://mainindex.fun">mainindex.fun</a> network
           </p>
           <div className="footer-links">

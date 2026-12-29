@@ -1,6 +1,6 @@
 # Stadium Index
 
-Open-data global reference atlas profiling **100 iconic world stadiums** across seven regions and six primary sports—complete with true-scale SVG capacity benchmarks, an interactive Crowd Fill & Egress Estimator, Natural Earth vector maps, side-by-side comparison, and eight curated Top 10 rankings. Part of the [mainindex.fun](https://mainindex.fun) reference network.
+Open-data global reference atlas profiling **124 iconic world stadiums** (the original 100 flagships plus all 30 current MLB home parks) across seven regions and six primary sports—complete with true-scale SVG capacity benchmarks, an interactive Crowd Fill & Egress Estimator, Natural Earth vector maps, side-by-side comparison, and eight curated Top 10 rankings. Part of the [mainindex.fun](https://mainindex.fun) reference network.
 
 ## Features
 - **Normalized SQLite + JSON build (`npm run db`)**: Built via Node 22 `node:sqlite` from `db/seed/*.csv` with strict foreign-key and `CHECK` constraints across `regions`, `sports`, `roof_types`, `surfaces`, `eras`, `countries`, `stadiums`, and `stadium_crosslinks`.
