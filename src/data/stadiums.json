@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:14:41.992Z",
+  "generatedAt": "2027-01-01T05:51:22.169Z",
   "counts": {
     "stadiums": 124,
     "regions": 7,
@@ -5154,6 +5154,13 @@
       "sections": 51
     },
     {
+      "page": "chase-field",
+      "folder": "chase-field",
+      "version": "5d3a4adbf0",
+      "megabytes": 12.3,
+      "sections": 128
+    },
+    {
       "page": "citi-field",
       "folder": "citi-field",
       "version": "7340e209dd",
@@ -5203,6 +5210,13 @@
       "sections": 214
     },
     {
+      "page": "globe-life-field",
+      "folder": "globe-life-field",
+      "version": "ea9fd26a46",
+      "megabytes": 12.4,
+      "sections": 139
+    },
+    {
       "page": "great-american-ball-park",
       "folder": "great-american-ball-park",
       "version": "0c40fc5ee6",
@@ -5222,6 +5236,13 @@
       "version": "19ec3b4c10",
       "megabytes": 13.5,
       "sections": 154
+    },
+    {
+      "page": "loandepot-park",
+      "folder": "loandepot-park",
+      "version": "fd287cd9b6",
+      "megabytes": 12.1,
+      "sections": 93
     },
     {
       "page": "nationals-park",
@@ -5273,6 +5294,20 @@
       "sections": 19
     },
     {
+      "page": "rogers-centre",
+      "folder": "rogers-centre",
+      "version": "21d30ff68c",
+      "megabytes": 12.8,
+      "sections": 118
+    },
+    {
+      "page": "sutter-health-park",
+      "folder": "sutter-health-park",
+      "version": "bbdc325ef7",
+      "megabytes": 9.5,
+      "sections": 31
+    },
+    {
       "page": "t-mobile-park",
       "folder": "t-mobile-park",
       "version": "f528528c41",
@@ -5285,6 +5320,13 @@
       "version": "384bb2a8de",
       "megabytes": 13,
       "sections": 131
+    },
+    {
+      "page": "tropicana-field",
+      "folder": "tropicana-field",
+      "version": "86340ec13e",
+      "megabytes": 12,
+      "sections": 105
     },
     {
       "page": "truist-field",
@@ -5306,6 +5348,13 @@
       "version": "acbcf9bae3",
       "megabytes": 8.8,
       "sections": 19
+    },
+    {
+      "page": "wintrust-field",
+      "folder": "wintrust-field",
+      "version": "7b8053a2c0",
+      "megabytes": 8.7,
+      "sections": 15
     },
     {
       "page": "wrigley-field",
