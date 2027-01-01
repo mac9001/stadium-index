@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:20:25.636Z",
+  "generatedAt": "2027-01-01T05:14:41.992Z",
   "counts": {
     "stadiums": 124,
     "regions": 7,
@@ -5112,11 +5112,25 @@
   ],
   "ballparks3d": [
     {
+      "page": "american-family-field",
+      "folder": "american-family-field",
+      "version": "fb7b139f79",
+      "megabytes": 12.7,
+      "sections": 149
+    },
+    {
       "page": "angel-stadium",
       "folder": "angel-stadium",
       "version": "7986dd9e26",
       "megabytes": 24.1,
       "sections": 200
+    },
+    {
+      "page": "atrium-health-ballpark",
+      "folder": "atrium-health-ballpark",
+      "version": "e256e7fedc",
+      "megabytes": 8.9,
+      "sections": 15
     },
     {
       "page": "busch-stadium",
@@ -5131,6 +5145,13 @@
       "version": "893e7dce8a",
       "megabytes": 15.1,
       "sections": 131
+    },
+    {
+      "page": "camelback-ranch",
+      "folder": "camelback-ranch",
+      "version": "85a06e5d57",
+      "megabytes": 9.7,
+      "sections": 51
     },
     {
       "page": "citi-field",
@@ -5161,6 +5182,13 @@
       "sections": 130
     },
     {
+      "page": "daikin-park",
+      "folder": "daikin-park",
+      "version": "f6e6a2cbed",
+      "megabytes": 13.2,
+      "sections": 136
+    },
+    {
       "page": "dodger-stadium",
       "folder": "dodger-stadium",
       "version": "26fe77ad40",
@@ -5180,6 +5208,20 @@
       "version": "0c40fc5ee6",
       "megabytes": 13.3,
       "sections": 120
+    },
+    {
+      "page": "impact-field",
+      "folder": "impact-field",
+      "version": "12a8b0ef0b",
+      "megabytes": 7.8,
+      "sections": 0
+    },
+    {
+      "page": "kauffman-stadium",
+      "folder": "kauffman-stadium",
+      "version": "19ec3b4c10",
+      "megabytes": 13.5,
+      "sections": 154
     },
     {
       "page": "nationals-park",
@@ -5224,6 +5266,20 @@
       "sections": 123
     },
     {
+      "page": "regions-field",
+      "folder": "regions-field",
+      "version": "f58ed14c7c",
+      "megabytes": 8.2,
+      "sections": 19
+    },
+    {
+      "page": "t-mobile-park",
+      "folder": "t-mobile-park",
+      "version": "f528528c41",
+      "megabytes": 13.8,
+      "sections": 130
+    },
+    {
       "page": "target-field",
       "folder": "target-field",
       "version": "384bb2a8de",
@@ -5231,11 +5287,39 @@
       "sections": 131
     },
     {
+      "page": "truist-field",
+      "folder": "truist-field",
+      "version": "d244e93469",
+      "megabytes": 8.3,
+      "sections": 25
+    },
+    {
+      "page": "truist-park",
+      "folder": "truist-park",
+      "version": "17d07e76c4",
+      "megabytes": 13.2,
+      "sections": 136
+    },
+    {
+      "page": "truist-stadium",
+      "folder": "truist-stadium",
+      "version": "acbcf9bae3",
+      "megabytes": 8.8,
+      "sections": 19
+    },
+    {
       "page": "wrigley-field",
       "folder": "wrigley-field",
       "version": "ee2b9e5de3",
       "megabytes": 19.6,
       "sections": 166
+    },
+    {
+      "page": "yankee-stadium",
+      "folder": "yankee-stadium",
+      "version": "2acbe4f3d6",
+      "megabytes": 15.3,
+      "sections": 180
     }
   ]
 }
