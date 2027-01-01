@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:51:22.169Z",
+  "generatedAt": "2027-01-01T16:14:58.348Z",
   "counts": {
     "stadiums": 124,
     "regions": 7,
@@ -4965,6 +4965,30 @@
       ]
     },
     {
+      "id": "northwestern-medicine-field",
+      "name": "Northwestern Medicine Field",
+      "city": "Geneva",
+      "state": "Illinois",
+      "team": "Kane County Cougars",
+      "league": "National Association of Professional Baseball",
+      "level": "Independent",
+      "opened_year": 1991,
+      "capacity": 10923,
+      "capacity_note": "The figure used since 2015; it was 7,400 before",
+      "left_ft": 335,
+      "center_ft": 400,
+      "right_ft": 335,
+      "cost_usd_m": 5,
+      "lat": 41.88065,
+      "lon": -88.28176,
+      "summary": "The largest ballpark in independent league baseball, with stepped picnic decks along the outfield wall.",
+      "history_note": "Opened in April 1991 as Kane County Events Park. The Cougars were a major league farm team here through 2020, joined the American Association in 2021 and move to the National Association, the former Frontier League, for the 2027 season. The team belongs to an independent league and is not part of any major league club's system.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Northwestern_Medicine_Field",
+        "https://kccougars.com/news/cleburne-railroaders-and-kane-county-cougars-join-the-national-association-of-professional-baseball"
+      ]
+    },
+    {
       "id": "truist-field",
       "name": "Truist Field",
       "city": "Charlotte",
@@ -5062,6 +5086,54 @@
       ]
     },
     {
+      "id": "steel-yard",
+      "name": "Steel Yard",
+      "city": "Gary",
+      "state": "Indiana",
+      "team": "Gary SouthShore RailCats",
+      "league": "American Association",
+      "level": "Independent",
+      "opened_year": 2002,
+      "capacity": 6139,
+      "capacity_note": null,
+      "left_ft": 320,
+      "center_ft": 400,
+      "right_ft": 335,
+      "cost_usd_m": 45,
+      "lat": 41.60287,
+      "lon": -87.33222,
+      "summary": "A brick and steel ballpark between downtown Gary and the elevated Indiana Toll Road, with the South Shore Line running behind left field.",
+      "history_note": "Opened in August 2002. The RailCats played their first home game here on May 26, 2003. The park was long known as U.S. Steel Yard. The team belongs to an independent league and is not part of any major league club's system.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Steel_Yard_(baseball_stadium)",
+        "https://railcatsbaseball.com/ballpark/seating-chart/"
+      ]
+    },
+    {
+      "id": "slammers-stadium",
+      "name": "Slammers Stadium",
+      "city": "Joliet",
+      "state": "Illinois",
+      "team": "Joliet Slammers",
+      "league": "National Association of Professional Baseball",
+      "level": "Independent",
+      "opened_year": 2002,
+      "capacity": 6016,
+      "capacity_note": null,
+      "left_ft": 348,
+      "center_ft": 400,
+      "right_ft": 327,
+      "cost_usd_m": 27,
+      "lat": 41.52571,
+      "lon": -88.0779,
+      "summary": "A brick downtown ballpark beside the railroad, with steel gate towers at the corner behind home plate.",
+      "history_note": "Opened on June 6, 2002, as Silver Cross Field and renamed several times since. The Joliet Jackhammers played here through 2010, and the Slammers followed in 2011. The team belongs to an independent league and is not part of any major league club's system.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Slammers_Stadium",
+        "https://jolietslammers.com"
+      ]
+    },
+    {
       "id": "truist-stadium",
       "name": "Truist Stadium",
       "city": "Winston-Salem",
@@ -5107,6 +5179,30 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Atrium_Health_Ballpark",
         "https://en.wikipedia.org/wiki/Kannapolis_Cannon_Ballers"
+      ]
+    },
+    {
+      "id": "ozinga-field",
+      "name": "Ozinga Field",
+      "city": "Crestwood",
+      "state": "Illinois",
+      "team": "Windy City ThunderBolts",
+      "league": "National Association of Professional Baseball",
+      "level": "Independent",
+      "opened_year": 1999,
+      "capacity": 3500,
+      "capacity_note": "4,200 with standing room",
+      "left_ft": 330,
+      "center_ft": 390,
+      "right_ft": 330,
+      "cost_usd_m": null,
+      "lat": 41.63706,
+      "lon": -87.73169,
+      "summary": "A small ballpark with an upper deck on the third-base side only, and power lines passing close by.",
+      "history_note": "Built in 1999 for the Cook County Cheetahs, who later became the Windy City ThunderBolts. It was called Standard Bank Stadium from 2008 to 2018. The team belongs to an independent league and is not part of any major league club's system.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ozinga_Field",
+        "https://wcthunderbolts.com/pages/ozinga-field-facts"
       ]
     }
   ],
@@ -5252,11 +5348,25 @@
       "sections": 112
     },
     {
+      "page": "northwestern-medicine-field",
+      "folder": "northwestern-medicine-field",
+      "version": "3af09c78b3",
+      "megabytes": 11.3,
+      "sections": 16
+    },
+    {
       "page": "oracle-park",
       "folder": "oracle-park",
       "version": "a8dd1d63ff",
       "megabytes": 14.5,
       "sections": 120
+    },
+    {
+      "page": "ozinga-field",
+      "folder": "ozinga-field",
+      "version": "69769dc184",
+      "megabytes": 9.3,
+      "sections": 21
     },
     {
       "page": "petco-park",
@@ -5299,6 +5409,20 @@
       "version": "21d30ff68c",
       "megabytes": 12.8,
       "sections": 118
+    },
+    {
+      "page": "slammers-stadium",
+      "folder": "slammers-stadium",
+      "version": "541707851b",
+      "megabytes": 7.1,
+      "sections": 15
+    },
+    {
+      "page": "steel-yard",
+      "folder": "steel-yard",
+      "version": "354216563e",
+      "megabytes": 11,
+      "sections": 17
     },
     {
       "page": "sutter-health-park",

@@ -143,11 +143,11 @@ export function ChicagoBallparksPage() {
       </nav>
 
       <section className="hero-card">
-        <p className="eyebrow">Four parks, one metro area</p>
+        <p className="eyebrow">Eight parks, one metro area</p>
         <h1>Ballparks Around Chicago</h1>
         <p className="hero-lead">
-          Two major league parks in the city, and two of the independent league parks in the suburbs. The teams in Rosemont and
-          Schaumburg play in leagues of their own and do not belong to the Cubs or the White Sox.
+          Two major league parks in the city, and six independent league parks in the suburbs, Joliet and Gary. The six
+          independent teams play in leagues of their own and do not belong to the Cubs or the White Sox.
         </p>
       </section>
 
