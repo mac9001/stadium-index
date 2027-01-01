@@ -8,6 +8,7 @@ Open-data global reference atlas profiling **124 iconic world stadiums** across 
 - **StadiumMap**: Natural Earth 110m vector projection (`d3-geo` + `topojson-client` + `world-atlas`) with capacity-scaled floodlight markers and regional zoom.
 - **StadiumComparer**: Side-by-side matchup of any two stadiums across capacity, record attendance, opening year, roof/surface architecture, and estimated construction cost.
 - **Static SSR Prerendering**: Full HTML prerendering for every route, valid JSON-LD `@graph` (`StadiumOrArena`, `FAQPage`, `BreadcrumbList`), canonical links, OG/Twitter tags, `sitemap.xml`, `robots.txt`, and `404.html`.
+- Ballparks in 3D: a still picture first, the model loads after a click (`/ballparks/`). See `AGENTS.md` for adding a park.
 
 ## Local Development
 ```bash

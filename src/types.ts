@@ -85,6 +85,40 @@ export interface Stadium {
   crosslinks: StadiumCrosslink[];
 }
 
+export type BallparkLevel = 'Triple-A' | 'Double-A' | 'High-A' | 'Single-A' | 'Rookie' | 'Independent';
+
+/** A minor league or independent ballpark. Not part of the capacity ranking. */
+export interface SmallBallpark {
+  id: string;
+  name: string;
+  city: string;
+  state: string;
+  team: string;
+  league: string;
+  level: BallparkLevel;
+  opened_year: number;
+  capacity: number;
+  capacity_note: string | null;
+  left_ft: number;
+  center_ft: number;
+  right_ft: number;
+  cost_usd_m: number | null;
+  lat: number;
+  lon: number;
+  summary: string;
+  history_note: string;
+  sources: string[];
+}
+
+/** A ballpark with a 3D view. Written by scripts/add-ballpark.mjs, one file per park in viewer/parks. */
+export interface Ballpark3DEntry {
+  page: string;
+  folder: string;
+  version: string;
+  megabytes: number;
+  sections: number;
+}
+
 export interface StadiumsDataset {
   generatedAt: string;
   counts: {
@@ -105,6 +139,8 @@ export interface StadiumsDataset {
   eras: Era[];
   countries: Country[];
   stadiums: Stadium[];
+  smallBallparks: SmallBallpark[];
+  ballparks3d: Ballpark3DEntry[];
 }
 
 export interface ListDef {

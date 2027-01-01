@@ -1,9 +1,12 @@
 import { Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
+import { BallparksPage } from './pages/BallparksPage';
+import { ChicagoBallparksPage, WhiteSoxPage } from './pages/BallparkGroupPages';
 import { ComparePage } from './pages/ComparePage';
 import { GroupPage } from './pages/GroupPage';
 import { HomePage } from './pages/HomePage';
 import { ListsPage } from './pages/ListsPage';
+import { SmallBallparkPage } from './pages/SmallBallparkPage';
 import { StadiumDetailPage } from './pages/StadiumDetailPage';
 import { StadiumsPage } from './pages/StadiumsPage';
 import { AboutPage, ContactPage, PrivacyPage, TermsPage } from './pages/StaticPages';
@@ -17,6 +20,14 @@ export function App() {
         <Route path="/stadiums" element={<StadiumsPage />} />
         <Route path="/stadiums/:id/" element={<StadiumDetailPage />} />
         <Route path="/stadiums/:id" element={<StadiumDetailPage />} />
+        <Route path="/ballparks/" element={<BallparksPage />} />
+        <Route path="/ballparks" element={<BallparksPage />} />
+        <Route path="/ballparks/white-sox/" element={<WhiteSoxPage />} />
+        <Route path="/ballparks/white-sox" element={<WhiteSoxPage />} />
+        <Route path="/ballparks/chicago/" element={<ChicagoBallparksPage />} />
+        <Route path="/ballparks/chicago" element={<ChicagoBallparksPage />} />
+        <Route path="/ballparks/:id/" element={<SmallBallparkPage />} />
+        <Route path="/ballparks/:id" element={<SmallBallparkPage />} />
         <Route path="/compare/" element={<ComparePage />} />
         <Route path="/compare" element={<ComparePage />} />
         <Route path="/lists/" element={<ListsPage />} />

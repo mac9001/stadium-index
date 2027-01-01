@@ -37,6 +37,14 @@ export function AboutPage() {
           crowd sizes, full-bowl clearance times, and equivalent town populations.
         </p>
 
+        <h2>Ballparks in 3D</h2>
+        <p>
+          The <Link to="/ballparks/">3D ballparks</Link> are our own illustrations, built from OpenStreetMap building
+          outlines, public measurements and photographs. They are not official models, and Stadium Index is not
+          connected with any team or league. Minor league and independent ballparks have their own pages and are not
+          part of the capacity ranking.
+        </p>
+
         <h2>Mapping, Sources &amp; Network Cross-Links</h2>
         <p>
           Venue specifications, opening dates, architectural notes, and historical highlights are synthesized from
