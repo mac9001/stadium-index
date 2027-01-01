@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import { Ballpark3D } from '../components/Ballpark3D';
 import { CapacityVisualizer } from '../components/CapacityVisualizer';
 import { FaqAccordion } from '../components/FaqAccordion';
 import { ResponsiveTable } from '../components/ResponsiveTable';
@@ -161,6 +162,8 @@ export function StadiumDetailPage() {
           </dl>
         </div>
       </section>
+
+      <Ballpark3D page={stadium.id} name={stadium.name} />
 
       <section className="standings-grid" aria-label="Global stadium rankings">
         <Link to="/lists/largest-capacity/" className="standing-tile">

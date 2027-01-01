@@ -213,6 +213,59 @@ for (const co of data.countries) {
   });
 }
 
+const in3d = data.ballparks3d.length;
+routes.push(
+  {
+    path: '/ballparks/',
+    title: 'Ballparks in 3D — Walk Around MLB Stadiums | Stadium Index',
+    description: `${in3d} baseball parks as 3D models to turn and explore: seating charts, the view from a section, night games and the crowd.`,
+  },
+  {
+    path: '/ballparks/white-sox/',
+    title: 'White Sox Ballparks — From Rookie Ball to Chicago | Stadium Index',
+    description: 'Every ballpark in the Chicago White Sox organization by level: Rate Field, Charlotte, Birmingham, Winston-Salem, Kannapolis, Camelback Ranch and the Dominican academy.',
+  },
+  {
+    path: '/ballparks/chicago/',
+    title: 'Ballparks Around Chicago — Major and Independent League | Stadium Index',
+    description: 'Wrigley Field, Rate Field, Impact Field in Rosemont and Wintrust Field in Schaumburg: capacity, field size and history of the professional ballparks around Chicago.',
+  }
+);
+
+for (const b of data.smallBallparks) {
+  const url = `${SITE_URL}/ballparks/${b.id}/`;
+  routes.push({
+    path: `/ballparks/${b.id}/`,
+    title: `${b.name} (${b.city}) — Field Size, Capacity & History | Stadium Index`,
+    description: `${b.name} in ${b.city}, ${b.state}, home of the ${b.team}: ${fmtNum(b.capacity)} capacity, opened ${b.opened_year}. ${b.summary}`.slice(0, 160),
+    extra: {
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'StadiumOrArena',
+            name: b.name,
+            description: b.summary,
+            url,
+            maximumAttendeeCapacity: b.capacity,
+            address: { '@type': 'PostalAddress', addressLocality: b.city, addressRegion: b.state, addressCountry: 'US' },
+            geo: { '@type': 'GeoCoordinates', latitude: b.lat, longitude: b.lon },
+            sameAs: b.sources.filter((s) => s.startsWith('https://en.wikipedia.org/')).slice(0, 1),
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Stadium Index', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Ballparks in 3D', item: `${SITE_URL}/ballparks/` },
+              { '@type': 'ListItem', position: 3, name: b.name, item: url },
+            ],
+          },
+        ],
+      },
+    },
+  });
+}
+
 for (const s of data.stadiums) {
   const region = regionsMap.get(s.region_id);
   const sport = sportsMap.get(s.primary_sport_id);

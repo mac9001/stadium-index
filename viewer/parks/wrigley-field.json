@@ -1,0 +1,36 @@
+{
+ "page": "wrigley-field",
+ "folder": "wrigley-field",
+ "version": "ee2b9e5de3",
+ "megabytes": 19.6,
+ "sections": 166,
+ "files": [
+  "model.glb",
+  "spots.json",
+  "sections.json"
+ ],
+ "settings": {
+  "sections": 1,
+  "home": [
+   -42.9,
+   -54.7,
+   0.9
+  ],
+  "mound": [
+   15.9,
+   20.5
+  ],
+  "plan": [
+   [
+    -35.6,
+    -45.2,
+    335
+   ],
+   [
+    -13.5,
+    -16.8,
+    0
+   ]
+  ]
+ }
+}

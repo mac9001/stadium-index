@@ -23,6 +23,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <nav className="nav-links" aria-label="Primary navigation">
             <NavLink to="/" end>Atlas</NavLink>
             <NavLink to="/stadiums/">Stadiums</NavLink>
+            <NavLink to="/ballparks/">3D Ballparks</NavLink>
             <NavLink to="/lists/">Top 10 Lists</NavLink>
             <NavLink to="/compare/">Compare</NavLink>
             <NavLink to="/about/">About</NavLink>
@@ -38,6 +39,7 @@ export function Layout({ children }: { children: ReactNode }) {
           </p>
           <div className="footer-links">
             <Link to="/stadiums/">Stadiums</Link>
+            <Link to="/ballparks/">3D Ballparks</Link>
             <Link to="/lists/">Lists</Link>
             <Link to="/compare/">Compare</Link>
             <Link to="/about/">About</Link>

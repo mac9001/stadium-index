@@ -1,5 +1,5 @@
 // Builds db/stadiums.sqlite (foreign keys + CHECK constraints enforced) and src/data/stadiums.json from db/seed/*.csv.
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
 
@@ -127,6 +127,28 @@ CREATE TABLE stadium_crosslinks (
   relation_note TEXT NOT NULL,
   PRIMARY KEY (stadium_id, target_site, target_slug)
 );
+-- Minor league and independent ballparks. They stay out of the ranked stadiums table on purpose.
+CREATE TABLE small_ballparks (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL UNIQUE,
+  city TEXT NOT NULL,
+  state TEXT NOT NULL,
+  team TEXT NOT NULL,
+  league TEXT NOT NULL,
+  level TEXT NOT NULL CHECK (level IN ('Triple-A', 'Double-A', 'High-A', 'Single-A', 'Rookie', 'Independent')),
+  opened_year INTEGER NOT NULL CHECK (opened_year BETWEEN 1880 AND 2030),
+  capacity INTEGER NOT NULL CHECK (capacity BETWEEN 500 AND 20000),
+  capacity_note TEXT,
+  left_ft INTEGER NOT NULL CHECK (left_ft BETWEEN 250 AND 400),
+  center_ft INTEGER NOT NULL CHECK (center_ft BETWEEN 350 AND 450),
+  right_ft INTEGER NOT NULL CHECK (right_ft BETWEEN 250 AND 400),
+  cost_usd_m REAL CHECK (cost_usd_m IS NULL OR cost_usd_m > 0),
+  lat REAL NOT NULL CHECK (lat BETWEEN -90 AND 90),
+  lon REAL NOT NULL CHECK (lon BETWEEN -180 AND 180),
+  summary TEXT NOT NULL,
+  history_note TEXT NOT NULL,
+  sources TEXT NOT NULL CHECK (sources LIKE 'https://%')
+);
 `);
 
 const tables = [
@@ -138,6 +160,7 @@ const tables = [
   'countries',
   'stadiums',
   'stadium_crosslinks',
+  'small_ballparks',
 ];
 
 db.exec('BEGIN');
@@ -242,6 +265,34 @@ if (stadiums.length < 100) {
   throw new Error(`Expected at least 100 stadiums, found ${stadiums.length}`);
 }
 
+const smallBallparks = all('SELECT * FROM small_ballparks ORDER BY capacity DESC, id').map((b) => ({
+  ...b,
+  sources: b.sources.split('|'),
+}));
+
+// Ballparks in 3D: one file per park in viewer/parks. Only the short facts go into the pages; the view settings load with the viewer.
+const pageIds = new Set([...stadiums.map((s) => s.id), ...smallBallparks.map((b) => b.id)]);
+if (pageIds.size !== stadiums.length + smallBallparks.length) {
+  throw new Error('A small ballpark has the same id as a ranked stadium.');
+}
+const ballparks3d = readdirSync(`${root}viewer/parks`)
+  .filter((f) => f.endsWith('.json'))
+  .sort()
+  .map((f) => {
+    const { page, folder, version, megabytes, sections } = JSON.parse(readFileSync(`${root}viewer/parks/${f}`, 'utf8'));
+    if (!pageIds.has(page)) throw new Error(`viewer/parks/${f}: no page with id ${page}`);
+    if (`${folder}.json` !== f) throw new Error(`viewer/parks/${f}: folder is ${folder}`);
+    for (const size of ['', '-640']) {
+      if (!existsSync(`${root}public/ballparks/${folder}${size}.webp`)) {
+        throw new Error(`Missing picture public/ballparks/${folder}${size}.webp`);
+      }
+    }
+    return { page, folder, version, megabytes, sections };
+  });
+if (new Set(ballparks3d.map((b) => b.page)).size !== ballparks3d.length) {
+  throw new Error('Two 3D ballparks point to the same page.');
+}
+
 const dataset = {
   generatedAt: new Date().toISOString(),
   counts: {
@@ -262,11 +313,13 @@ const dataset = {
   eras,
   countries,
   stadiums,
+  smallBallparks,
+  ballparks3d,
 };
 
 mkdirSync(`${root}src/data`, { recursive: true });
 writeFileSync(`${root}src/data/stadiums.json`, JSON.stringify(dataset, null, 2), 'utf8');
 db.close();
 console.log(
-  `Built db/stadiums.sqlite and src/data/stadiums.json: ${stadiums.length} stadiums across ${countries.length} countries and ${regions.length} regions, ${crossRows.length} crosslinks.`
+  `Built db/stadiums.sqlite and src/data/stadiums.json: ${stadiums.length} stadiums across ${countries.length} countries and ${regions.length} regions, ${crossRows.length} crosslinks, ${smallBallparks.length} small ballparks, ${ballparks3d.length} ballparks in 3D.`
 );
