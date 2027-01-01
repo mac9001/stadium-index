@@ -113,4 +113,13 @@ export const WHITE_SOX_SOURCES = [
   'https://soxon35th.com/white-sox-break-ground-on-new-facility-in-the-dominican-republic',
 ];
 
-export const CHICAGO_BALLPARKS = ['wrigley-field', 'rate-field', 'wintrust-field', 'impact-field'];
+export const CHICAGO_BALLPARKS = [
+  'wrigley-field',
+  'rate-field',
+  'wintrust-field',
+  'impact-field',
+  'northwestern-medicine-field',
+  'slammers-stadium',
+  'steel-yard',
+  'ozinga-field',
+];

@@ -31,7 +31,7 @@ describe('ballparks in 3D', () => {
 
 describe('small ballparks', () => {
   it('stay out of the ranked stadiums', () => {
-    expect(smallBallparksMap.size).toBe(7);
+    expect(smallBallparksMap.size).toBe(11);
     for (const id of smallBallparksMap.keys()) expect(stadiumsMap.has(id)).toBe(false);
   });
 
@@ -67,6 +67,10 @@ describe('ballpark groups', () => {
       'Rate Field',
       'Wintrust Field',
       'Impact Field',
+      'Northwestern Medicine Field',
+      'Slammers Stadium',
+      'Steel Yard',
+      'Ozinga Field',
     ]);
   });
 });

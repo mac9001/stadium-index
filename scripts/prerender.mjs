@@ -228,7 +228,7 @@ routes.push(
   {
     path: '/ballparks/chicago/',
     title: 'Ballparks Around Chicago — Major and Independent League | Stadium Index',
-    description: 'Wrigley Field, Rate Field, Impact Field in Rosemont and Wintrust Field in Schaumburg: capacity, field size and history of the professional ballparks around Chicago.',
+    description: 'Wrigley Field, Rate Field and six independent league ballparks in Rosemont, Schaumburg, Geneva, Joliet, Crestwood and Gary: capacity, field size and history, with 3D views.',
   }
 );
 
